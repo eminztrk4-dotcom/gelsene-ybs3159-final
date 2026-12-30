@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fffaf6" />
+  <meta name="description" content="Gelsene yasal metinleri ve gizlilik bilgileri." />
+  <title>Yasal · Gelsene</title>
+  <link rel="icon" type="image/png" href="./assets/gelsene-tab-photoroom.png?v=1" />
+  <script>try{if(localStorage.getItem("gelsene-theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <style>
+    .legal-page{padding:clamp(46px,8vw,96px) 0 100px}.legal-wrap{width:min(100%,1040px);margin:auto}.legal-kicker{display:flex;align-items:center;gap:9px;color:#777176;font-size:9px;font-weight:700;letter-spacing:.18em}.legal-kicker i{width:7px;height:7px;border-radius:50%;background:var(--orange)}.legal-title{margin:16px 0 12px;color:var(--ink);font:700 clamp(38px,6vw,68px)/.98 var(--font-display);letter-spacing:-.075em}.legal-intro{max-width:650px;color:#716d72;font-size:15px;line-height:1.75}.legal-notice{margin:27px 0 34px;padding:16px 18px;border-left:3px solid var(--orange);border-radius:0 10px 10px 0;background:#fff3ee;color:#514b4e;font-size:13px;line-height:1.7}.legal-layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:22px;align-items:start}.legal-nav{position:sticky;top:102px;display:grid;gap:7px}.legal-tab{width:100%;padding:13px 15px;border:1px solid #e7e2df;border-radius:10px;background:rgba(255,255,255,.74);color:#514d52;text-align:left;font:600 13px var(--font-display);cursor:pointer;transition:background .2s,border-color .2s,color .2s}.legal-tab:hover{border-color:#ffb095;background:#fff7f3}.legal-tab[aria-selected="true"]{border-color:var(--ink);background:var(--ink);color:#fff}.legal-content{min-height:390px;padding:clamp(22px,4vw,38px);border:1px solid #e9e4e0;border-radius:16px;background:#fff;box-shadow:0 12px 36px rgba(37,27,23,.045)}.legal-content h2{margin:0 0 8px;color:var(--ink);font:700 clamp(24px,3vw,32px)/1.15 var(--font-display);letter-spacing:-.045em}.legal-date{margin:0 0 23px;color:#8c8589;font-size:11px;letter-spacing:.05em}.legal-content h3{margin:25px 0 8px;color:var(--ink);font:700 16px/1.35 var(--font-display)}.legal-content p,.legal-content li{color:#5f5a60;font-size:14px;line-height:1.8}.legal-content ul{padding-left:20px}.legal-placeholder{padding:12px 14px;border:1px dashed #e1a78f;border-radius:9px;background:#fffaf7;color:#6c5550!important}.legal-footer{margin-top:18px;color:#8e888c;font-size:11px;line-height:1.7}
+    @media(max-width:760px){.legal-page{padding:38px 0 64px}.legal-layout{grid-template-columns:1fr}.legal-nav{position:static;display:flex;gap:8px;overflow-x:auto;padding:0 0 8px;scrollbar-width:thin}.legal-tab{width:max-content;min-width:max-content;padding:11px 13px}.legal-content{min-height:300px}.legal-intro{font-size:14px}}
+    .legal-page{width:min(calc(100% - 48px),1120px);margin:auto}
+    .legal-wrap{max-width:none}
+    .legal-title{font-weight:800;letter-spacing:-.085em}
+    .legal-notice{display:flex;align-items:center;gap:14px;border:1px solid #ffd9c9;border-radius:16px;padding:18px 20px;background:linear-gradient(115deg,#fff0e8,#fffaf6)}
+    .legal-notice-icon{display:grid;place-items:center;flex:0 0 38px;height:38px;border-radius:12px;background:#ffe1d3;color:#b7431d;font-size:23px}
+    .legal-layout{grid-template-columns:260px minmax(0,1fr);gap:24px}
+    .legal-sidebar{padding:16px;border:1px solid var(--rule);border-radius:20px;background:var(--paper-warm)}
+    .legal-nav-label{padding:5px 8px 13px;font-size:10px;font-weight:800;letter-spacing:.15em;color:var(--muted)}
+    .legal-nav{position:static;gap:5px}
+    .legal-tab{border:1px solid transparent;background:transparent;border-radius:12px;padding:14px 12px}
+    .legal-tab[aria-selected="true"]{background:#fff0e8;color:#bc421b;border-color:#ffd0bb}
+    .legal-content{border-radius:22px;border-color:var(--rule);background:var(--paper-warm)}
+    html[data-theme="dark"] .legal-notice,html[data-theme="dark"] .legal-tab[aria-selected="true"]{background:#30221e;color:#ffb697;border-color:#674133}
+    html[data-theme="dark"] .legal-sidebar{background:#211f23}
+    @media(max-width:760px){.legal-layout{grid-template-columns:1fr}.legal-sidebar{padding:10px}.legal-nav{display:flex;overflow-x:auto}.legal-tab{width:max-content;min-width:max-content}}
+  </style>
+</head>
+<body class="is-ready">
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <main id="site-main">
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Gelsene ana sayfa"><span class="brand-symbol"><img src="./assets/gelsene-app-icon.png" alt="" /></span><span class="brand-name">gelsene</span></a>
+      <nav aria-label="Ana menü"><a href="./index.html#top">Ana Sayfa</a><a href="./etkinlikler.html">Etkinlikler</a><a href="./sss.html">SSS</a><a href="./iletisim.html">İletişim</a><button class="theme-toggle" type="button" aria-label="Koyu temaya geç" aria-pressed="false" title="Koyu temaya geç"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.6 8.6 0 1 0 20.2 15.3Z" /></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l-1.42-1.42m11.3-11.3-1.42 1.42" /></svg></button></nav>
+      <div class="download-menu"><button class="top-cta" type="button" aria-expanded="false" aria-controls="download-options"><span class="signal-dot"></span> İNDİR</button><div class="download-options" id="download-options" hidden><a href="./app-store.html">App Store</a><a href="./google-play.html">Google Play</a></div></div>
+    </header>
+    <section class="legal-page"><div class="legal-wrap">
+      <div class="legal-kicker"><i></i> GELSENE · BİLGİ VE ŞEFFAFLIK</div>
+      <h1 class="legal-title">Yasal bilgiler</h1>
+      <p class="legal-intro">Gelsene uygulamasının gizlilik, kullanım ve topluluk ilkeleri. Başlık seçerek ilgili metni görüntüleyebilirsin.</p>
+      <div class="legal-layout">
+        <div class="legal-sidebar"><div class="legal-nav-label">BELGELER</div><nav class="legal-nav" role="tablist" aria-label="Yasal metinler">
+          <button class="legal-tab" id="tab-kvkk" type="button" role="tab" aria-selected="true" aria-controls="legal-panel" data-doc="kvkk">KVKK Aydınlatma Metni</button>
+          <button class="legal-tab" id="tab-privacy" type="button" role="tab" aria-selected="false" aria-controls="legal-panel" data-doc="privacy">Gizlilik Politikası</button>
+          <button class="legal-tab" id="tab-terms" type="button" role="tab" aria-selected="false" aria-controls="legal-panel" data-doc="terms">Kullanım Koşulları</button>
+          <button class="legal-tab" id="tab-community" type="button" role="tab" aria-selected="false" aria-controls="legal-panel" data-doc="community">Topluluk Kuralları</button>
+        </nav></div>
+        <article class="legal-content" id="legal-panel" role="tabpanel" aria-labelledby="tab-kvkk" tabindex="0"></article>
+      </div>
+    </div></section>
+  </main>
+  <script type="module" src="./js/theme.js"></script>
+  <script type="module">
+    import { docs } from "./js/legal-content.js";
+    const tabs=[...document.querySelectorAll(".legal-tab")],panel=document.getElementById("legal-panel");
+    function selectDoc(id,update=true){if(!docs[id])id="kvkk";const tab=tabs.find(item=>item.dataset.doc===id);tabs.forEach(item=>{const active=item===tab;item.setAttribute("aria-selected",String(active));item.tabIndex=active?0:-1});panel.setAttribute("aria-labelledby",tab.id);panel.innerHTML=`<h2>${docs[id].title}</h2><p class="legal-date">${docs[id].date}</p>${docs[id].html}`;if(update)history.replaceState(null,"",`#${id}`)}
+    tabs.forEach((tab,index)=>{tab.addEventListener("click",()=>selectDoc(tab.dataset.doc));tab.addEventListener("keydown",event=>{if(!["ArrowDown","ArrowUp","Home","End"].includes(event.key))return;event.preventDefault();const next=event.key==="Home"?0:event.key==="End"?tabs.length-1:(index+(event.key==="ArrowDown"?1:tabs.length-1))%tabs.length;tabs[next].focus();tabs[next].click()})});selectDoc(location.hash.slice(1),false);
+    document.querySelector(".top-cta").addEventListener("click",event=>{const button=event.currentTarget,menu=document.getElementById("download-options"),open=button.getAttribute("aria-expanded")==="true";button.setAttribute("aria-expanded",String(!open));menu.hidden=open});document.addEventListener("click",event=>{if(!event.target.closest(".download-menu")){document.querySelector(".top-cta").setAttribute("aria-expanded","false");document.getElementById("download-options").hidden=true}});
+  </script>
+  <script type="module" src="./js/page-transition.js"></script>
+</body>
+</html>
+
+
+
+

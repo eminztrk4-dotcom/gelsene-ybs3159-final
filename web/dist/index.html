@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fffaf6" />
+    <meta name="description" content="Şehirde hayat var. Gelsene. Etkinlikleri, yeni mekânları ve aynı ilgi alanlarını paylaşan insanları keşfet." />
+    <meta property="og:title" content="GELSENE — Şehirde hayat var. Gelsene." />
+    <meta property="og:description" content="Yeni insanlar. Yeni mekânlar. Yeni hikâyeler. Şehrin sosyal hayatı artık cebinde." />
+    <link rel="icon" type="image/png" href="./assets/gelsene-tab-photoroom.png?v=1" sizes="64x64" />
+    <title>GELSENE — Şehirde hayat var. Gelsene.</title>
+    <script>try{if(localStorage.getItem("gelsene-theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>
+    <script>if(location.protocol==="file:")document.documentElement.classList.add("file-preview")</script>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script>try{const reload=performance.getEntriesByType("navigation")[0]?.type==="reload";if(reload)sessionStorage.removeItem("gelsene-intro-seen");if(reload||!sessionStorage.getItem("gelsene-intro-seen"))document.documentElement.classList.add("show-first-intro")}catch{document.documentElement.classList.add("show-first-intro")}</script>
+  </head>
+  <body class="is-ready">
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+    <div class="intro" id="intro" aria-live="polite">
+      <div class="intro-wash"></div>
+      <p class="intro-line" id="intro-line">Şehirde hayat var<br /><span>Gelsene</span></p>
+      <a class="intro-skip" href="#intro-end" id="skip-intro" aria-label="Açılışı geç">GEÇ <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <div class="cursor-orb" id="cursor-orb" aria-hidden="true"></div>
+
+    <span id="intro-end" aria-hidden="true"></span>
+    <main id="site-main">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Gelsene ana sayfa">
+          <span class="brand-symbol"><img src="./assets/gelsene-app-icon.png" alt="" /></span>
+          <span class="brand-name">gelsene</span>
+        </a>
+        <nav aria-label="Ana menü">
+          <a class="is-current" href="#top" aria-current="page">Ana Sayfa</a>
+          <a href="./etkinlikler.html">Etkinlikler</a>
+          <a href="./sss.html">SSS</a>
+          <a href="./iletisim.html">İletişim</a>
+
+          <button class="theme-toggle" type="button" aria-label="Koyu temaya geç" aria-pressed="false" title="Koyu temaya geç">
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.6 8.6 0 1 0 20.2 15.3Z" /></svg>
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></svg>
+          </button>
+        </nav>
+        <div class="download-menu">
+          <button class="top-cta magnetic" type="button" aria-expanded="false" aria-controls="download-options"><span class="signal-dot"></span> İNDİR</button>
+          <div class="download-options" id="download-options" hidden>
+            <a href="./app-store.html">App Store</a>
+            <a href="./google-play.html">Google Play</a>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero hero-simple" id="top" aria-labelledby="hero-title">
+        <div class="hero-heading-wrap">
+          <h1 id="hero-title" class="hero-title hero-title-message" aria-label="Şehirde Hayat Var. Gelsene.">Şehirde<br /><span>Hayat Var</span></h1>
+        </div>
+
+        <div class="hero-copy">
+          <p class="hero-slogan"><em>Gelsene.</em></p>
+          <p class="hero-description"><strong>Yeni insanlar. Yeni mekânlar. Yeni hikâyeler.</strong><br />Şehrin sosyal hayatı artık cebinde.</p>
+
+          <div class="store-block">
+            <div class="store-row" aria-label="Uygulama mağazaları">
+              <a class="store-badge" href="./app-store.html" aria-label="Gelsene App Store sayfasını aç">
+                <svg class="store-icon store-icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.46 12.72c.02 2.18 1.92 2.91 1.94 2.92-.02.05-.3 1.05-.99 2.09-.6.9-1.23 1.8-2.22 1.82-.97.02-1.28-.59-2.38-.59s-1.46.57-2.38.61c-.96.04-1.69-.98-2.3-1.88-1.26-1.83-2.22-5.17-.93-7.43.64-1.12 1.78-1.83 3.02-1.85.94-.02 1.82.65 2.38.65.55 0 1.59-.8 2.68-.68.45.02 1.72.18 2.53 1.37-.07.04-1.51.88-1.35 2.97ZM14.9 6.75c.5-.6.84-1.43.75-2.25-.73.03-1.61.49-2.13 1.09-.47.54-.88 1.38-.77 2.19.81.06 1.65-.42 2.15-1.03Z"/></svg>
+                <span><small>HEMEN İNDİRİN</small><b>App Store</b></span>
+              </a>
+              <a class="store-badge" href="./google-play.html" aria-label="Gelsene Google Play sayfasını aç">
+                <svg class="store-icon store-icon-google" viewBox="0 0 24 24" aria-hidden="true"><path class="google-blue" d="M3.2 2.2 13.4 12 3.2 21.8c-.3-.4-.5-.9-.5-1.6V3.8c0-.7.2-1.2.5-1.6Z"/><path class="google-green" d="m3.2 2.2 12.3 7.1L13.4 12 3.2 2.2Z"/><path class="google-red" d="m3.2 21.8 12.3-7.1L13.4 12 3.2 21.8Z"/><path class="google-yellow" d="m15.5 9.3 4.3 2.5c1 .6 1 1.8 0 2.4l-4.3 2.5L13.4 12l2.1-2.7Z"/></svg>
+                <span><small>ŞİMDİ KEŞFEDİN</small><b>Google Play</b></span>
+              </a>
+            </div>
+          </div>
+          <a class="scroll-cue magnetic" href="#kesfet"><span class="scroll-ring">↓</span><span>Şehrini keşfet</span><small>01 / 03</small></a>
+        </div>
+
+        <div class="hero-stage" id="phone" aria-label="Sürükleyerek döndürülebilen Gelsene telefon modeli">
+          <div class="stage-blob" aria-hidden="true"></div>
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="sun-disc" aria-hidden="true"></div>
+          <div class="stage-caption stage-caption-top"><span>GELSENE / 01</span><span>APP PREVIEW · 360°</span></div>
+          <div class="stage-caption stage-caption-side">ŞEHRİN AKIŞI, CEBİNDE</div>
+          <div class="phone-shadow" aria-hidden="true"></div>
+          <div class="phone-loader" id="phone-loader" aria-hidden="true">
+            <div class="loader-frame"><div class="loader-screen"><img src="./assets/phone-screens/home.png" alt="Gelsene uygulama ana sayfa önizlemesi" /></div></div>
+          </div>
+          <canvas id="phone-canvas" aria-label="Telefon modeli. Ekranda Ana sayfa. Sağ ve sol oklarla döndür, fare veya parmakla sürükle."></canvas>
+          <div class="drag-hint" id="drag-hint"><span>↔</span> Telefonu çevirmek için sürükle</div>
+          <div class="stage-index"><span>GERÇEK KARŞILAŞMALAR</span><i></i><span>01—05</span></div>
+        </div>
+
+        <div class="hero-foot"><span class="hero-coordinate">YENİ İNSANLAR / YENİ MEKÂNLAR / YENİ HİKÂYELER</span><span class="hero-scroll-label">AŞAĞI KAYDIR <b>↓</b></span></div>
+
+        <section class="screen-switcher" aria-label="Telefon ekranını seç">
+          <div class="switcher-copy"><span class="mini-label">UYGULAMADAN BİR KARE</span><b>Şehre açılan ekranlar</b></div>
+          <div class="screen-tabs" id="screen-tabs" role="tablist" aria-label="Uygulama önizlemeleri">
+            <button class="screen-tab is-active" type="button" role="tab" aria-selected="true" data-screen="home"><span>01</span> Ana sayfa</button>
+            <button class="screen-tab" type="button" role="tab" aria-selected="false" data-screen="search"><span>02</span> Keşfet</button>
+            <button class="screen-tab" type="button" role="tab" aria-selected="false" data-screen="create"><span>03</span> Etkinlik ekle</button>
+            <button class="screen-tab" type="button" role="tab" aria-selected="false" data-screen="messages"><span>04</span> Mesajlar</button>
+            <button class="screen-tab" type="button" role="tab" aria-selected="false" data-screen="settings"><span>05</span> Profil</button>
+          </div>
+          <span class="switcher-count" id="switcher-count">01 <i>/</i> 05</span>
+        </section>
+      </section>
+
+      <section class="manifesto" id="kesfet">
+        <div class="manifesto-index" data-reveal><span>02 / ŞEHRİ KEŞFET</span></div>
+        <div class="manifesto-main">
+          <p class="eyebrow"><span class="eyebrow-mark">✳</span> BİR ŞEHİR, BİNLERCE İHTİMAL</p>
+          <h2>Evden çıkmak<br />için <span>bir sebep</span></h2>
+        </div>
+        <div class="manifesto-right" data-reveal>
+          <p>Yeni bir konser, henüz keşfetmediğin bir kahveci ya da aynı yöne yürüyen biri. Şehir, karşılaşmalarla güzelleşir.</p>
+          <a class="text-link magnetic" href="#features">GELSENE’Yİ TANI <span aria-hidden="true">↘</span></a>
+        </div>
+        <span class="manifesto-mark" aria-hidden="true">G</span>
+      </section>
+
+      <svg class="flow-ribbon" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+        <path class="flow-path flow-path-wide" d="M-40 151 C154 33 278 42 418 117 C572 199 668 224 818 124 C966 26 1042 23 1174 100 C1276 159 1354 165 1480 62" />
+        <path class="flow-path flow-path-light" d="M-40 151 C154 33 278 42 418 117 C572 199 668 224 818 124 C966 26 1042 23 1174 100 C1276 159 1354 165 1480 62" />
+        <path class="flow-path flow-path-fine" d="M-40 181 C154 63 278 72 418 147 C572 229 668 254 818 154 C966 56 1042 53 1174 130 C1276 189 1354 195 1480 92" />
+      </svg>
+
+      <section class="city-pillars" aria-label="Gelsene ile şehirde yapabileceklerin">
+        <article class="city-pillar city-pillar--people">
+          <div class="city-pillar-copy">
+            <span class="city-pillar-number">01 / TOPLULUK</span>
+            <h2>Yeni insanlarla tanış</h2>
+            <p>Şehrinde sana yakın insanlarla tanış.</p>
+          </div>
+          <div class="city-pillar-art">
+            <img src="./assets/city-people.svg" alt="" loading="lazy" decoding="async" />
+          </div>
+        </article>
+        <article class="city-pillar city-pillar--events">
+          <div class="city-pillar-copy">
+            <span class="city-pillar-number">02 / ETKİNLİK</span>
+            <h2>Yakınındaki etkinlikleri keşfet</h2>
+            <p>Sana göre etkinlikleri ve mekânları bul.</p>
+          </div>
+          <div class="city-pillar-art">
+            <img src="./assets/city-events.svg" alt="" loading="lazy" decoding="async" />
+          </div>
+        </article>
+        <article class="city-pillar city-pillar--route">
+          <div class="city-pillar-copy">
+            <span class="city-pillar-number">03 / AYNI ROTA</span>
+            <h2>Aynı yöne gidenlerle buluş</h2>
+            <p>Yolculuğunu paylaş, birlikte git.</p>
+          </div>
+          <div class="city-pillar-art">
+            <img src="./assets/city-route.svg" alt="" loading="lazy" decoding="async" />
+          </div>
+        </article>
+      </section>
+
+      <section class="feature-showcase" id="features" aria-label="Gelsene özellikleri">
+        <div class="showcase-heading">
+          <div class="showcase-meta"><span>03 / GELSENE’DE NELER VAR?</span></div>
+          <h2>Şehirde <em>yerin var</em></h2>
+          <p>Bir etkinlik, yeni bir mekân ya da aynı şeyi seven biri. İlk adım, şehrin içinde.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card feature-event" data-reveal>
+            <div class="feature-art" data-parallax><img src="./assets/feature-event.png" alt="Gün batımında sahil etkinliğinde buluşan arkadaşlar" loading="lazy" decoding="async" /></div>
+            <div class="feature-copy"><div class="feature-meta"><span>01 / ETKİNLİK</span></div><h3>Bir etkinlikte <em>buluş</em></h3><p>Şehrindeki konserleri, atölyeleri ve küçük kaçamakları keşfet.</p></div>
+          </article>
+          <article class="feature-card feature-table" data-reveal>
+            <div class="feature-art" data-parallax><img src="./assets/feature-city-crop.png" alt="Akşam ışığında şehirde yeni bir mekân keşfeden kişi" loading="lazy" decoding="async" /></div>
+            <div class="feature-copy"><div class="feature-meta"><span>02 / MEKÂN</span></div><h3>Şehre başka<br /><em>gözle bak</em></h3><p>Yeni favori mekânını bul, güzel bir kampanyayı kaçırma.</p></div>
+          </article>
+          <article class="feature-card feature-people" data-reveal>
+            <div class="feature-art" data-parallax><img src="./assets/feature-people-crop.png" alt="Ortak ilgi alanları etrafında buluşan bir grup arkadaş" loading="lazy" decoding="async" /></div>
+            <div class="feature-copy"><div class="feature-meta"><span>03 / TOPLULUK</span></div><h3>İnsanlar,<br /><em>ortak şeyler</em></h3><p>İlgi alanını paylaşan insanlarla tanış, kampüs topluluğuna katıl.</p></div>
+          </article>
+          <article class="feature-card feature-route" data-reveal>
+            <div class="feature-art" data-parallax><img src="./assets/feature-route-crop.png" alt="Şehirde aynı rotada buluşan arkadaşlar ve taksi" loading="lazy" decoding="async" /></div>
+            <div class="feature-copy"><div class="feature-meta"><span>04 / AYNI ROTA</span></div><h3>Aynı yöne<br /><em>gidiyorsan</em></h3><p>Aynı güzergahtaki yolculuk ilanlarını paylaş. Gelsene taksi çağırmaz.</p></div>
+          </article>
+        </div>
+      </section>
+
+<section class="closing" id="yakinda">
+        <div class="closing-inner">
+          <div class="closing-lockup"><span class="closing-logo"><img src="./assets/gelsene-app-icon.png" alt="" /></span><span>gelsene</span></div>
+          <h2>Şehrin hayatına <em>katıl</em></h2>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <nav class="footer-legal-nav" aria-label="Yasal bilgiler">
+          <a href="./yasal.html#kvkk">KVKK Aydınlatma Metni</a>
+          <a href="./yasal.html#privacy">Gizlilik Politikası</a>
+          <a href="./yasal.html#terms">Kullanım Koşulları</a>
+          <a href="./yasal.html#community">Topluluk Kuralları</a>
+        </nav>
+        <div class="footer-meta">
+        <a class="brand" href="#top" aria-label="Gelsene ana sayfa"><span class="brand-symbol"><img src="./assets/gelsene-app-icon.png" alt="" /></span><span class="brand-name">gelsene</span></a>
+        <span>Şehirde hayat var. Gelsene.</span>
+        <a href="#top" class="back-top magnetic">YUKARI <span aria-hidden="true">↑</span></a>
+        </div>
+      </footer>
+    </main>
+    <script type="module" src="./js/theme.js"></script>
+    <script type="module" src="./js/main.js"></script>
+    <script type="module" src="./js/page-transition.js"></script>
+</body>
+</html>
+
+
+
+
+

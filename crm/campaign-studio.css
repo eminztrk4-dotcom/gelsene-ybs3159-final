@@ -1,0 +1,102 @@
+.cs{--ink:#221f1c;--sub:#6c655f;--line:#e8e4df;--accent:#bd4008;width:min(1120px,96vw);height:min(850px,94dvh);max-width:none;max-height:none;margin:auto;background:white;color:var(--ink);border:none;border-radius:20px;padding:0;overflow:hidden;box-shadow:0 24px 80px #21180f36;font:14px/1.5 Inter,sans-serif}
+.cs::backdrop{background:#201c1966}
+body:has(.cs[open]){overflow:hidden}
+.cs-wrap{display:flex;flex-direction:column;height:100%}
+.cs header,.cs footer{padding:18px 26px;background:#fff}
+.cs header{border-bottom:1px solid var(--line)}
+.cs h2,.cs h3{font-family:'Barlow Condensed',sans-serif;font-weight:600;line-height:1.1;margin:0;font-size:30px}
+.cs h3{font-size:25px}
+.cs h4{font-size:15px;font-weight:650;margin:8px 0 0}
+.cs p,.studio-list p{margin:0;color:var(--sub,#69615b);font-size:13px;line-height:1.6}
+.cs small,.cs [role=status]{color:var(--sub);font-size:12px;font-weight:400}
+.cs-line,.cs footer,.cs-channel,.studio-tip{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.cs header h2,.cs footer>span{flex:1}
+.cs button:not(.btn){display:flex;align-items:center;gap:8px;text-align:left;color:inherit;font:inherit;background:none;border:0;cursor:pointer}
+.cs button:disabled{opacity:.6;cursor:wait}
+.cs nav{display:flex;gap:8px;margin-top:18px}
+.cs nav button{flex:1;padding:6px 0;white-space:nowrap;font-size:13px!important;color:var(--sub)!important}
+.cs nav b{display:grid;place-items:center;border-radius:50%;background:#f4f2ef;width:29px;height:29px;font-size:12px}
+.cs nav [aria-current]{color:var(--accent)!important;font-weight:600!important}
+.cs nav [aria-current] b{background:var(--accent);color:#fff}
+.cs-body{display:grid;grid-template-columns:minmax(0,65fr) minmax(0,35fr);min-height:0;flex:1;outline:0}
+.cs main,.cs aside{display:flex;flex-direction:column;gap:16px;min-width:0;overflow:auto;padding:24px 28px;overflow-wrap:anywhere;scrollbar-width:thin;overscroll-behavior:contain}
+.cs main>*,.cs aside>*{flex-shrink:0}
+.cs aside{background:#faf9f7;border-left:1px solid var(--line);gap:10px;font-size:13px}
+.cs aside h4{margin-top:12px}
+.cs aside h4:first-child{margin:0}
+.cs aside .cs-line span{color:var(--sub)}
+.cs footer{border-top:1px solid var(--line);padding-block:14px}
+.cs-field{display:grid;gap:6px;min-width:0;font-size:13px;font-weight:550}
+.cs-field>span{display:flex;justify-content:space-between}
+.cs :is(input:not([type=checkbox]),select,textarea),.studio-list select{box-sizing:border-box;width:100%;min-width:0;border:1px solid #dcd7d1;background:white;color:var(--ink,#222);padding:10px 12px;border-radius:10px;font:400 14px/1.45 Inter,sans-serif;min-height:42px}
+.cs textarea{resize:vertical}
+.cs :is(input,button,select,textarea):focus-visible,.cs-drop:focus-within{outline:2px solid #c14609;outline-offset:2px}
+.cs [role=alert],.studio-list [role=alert],.cs p.cs-error{color:#a12612}
+.cs .cs-error{padding:8px 24px;background:#fff2eb}
+.cs [aria-invalid=true]{border-color:#b52b17!important}
+.cs-pair,.cs-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.cs-tiles{gap:8px;align-items:stretch}
+.cs .cs-tiles button,.cs .cs-check{border:1px solid var(--line);border-radius:10px;padding:11px;display:flex;gap:10px;align-items:center;font-size:13px;cursor:pointer}
+.cs svg{flex-shrink:0}
+.cs .cs-tiles button:hover,.cs .cs-check:hover{border-color:#dd986f}
+.cs .cs-tiles [aria-pressed=true],.cs .cs-check:has(:checked){background:#fff4ec;border-color:#ec9b69;color:#9e3404}
+.cs input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px;flex-shrink:0}
+.cs .cs-drop{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;border:1px dashed #c4b9b1;padding:22px 14px;border-radius:12px;color:var(--sub);font-size:13px}
+.cs-drop input{position:absolute;inset:0;opacity:0;cursor:pointer;height:100%}
+.cs-note,.cs-review{padding:15px;border-radius:12px;background:#f7f5f2;font-size:13px}
+.cs-note button{color:var(--accent)!important;padding:5px 0}
+.cs-card{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.cs-card img{width:100%;display:block;aspect-ratio:2;object-fit:cover}
+.cs-card>div{display:grid;gap:9px;padding:16px;min-width:0}
+.cs-card strong{color:var(--accent);font-size:12px}
+.cs-card p{white-space:pre-line}
+.cs-channel .cs-check{flex:1}
+.cs-channel>div{width:130px}
+.cs-channel small{display:block}
+.cs-days,.cs-tags{display:flex;flex-wrap:wrap;gap:6px}
+.cs .cs-days label{padding:7px}
+.cs .cs-tags button{color:var(--accent);font-size:12px}
+.studio-list{padding:20px;min-width:0}
+.studio-list select{width:auto;margin-left:6px;font-size:13px}
+.studio-list td .btn{margin:2px}
+.studio-tip{border-top:1px solid #eae5df;padding-top:12px;margin-top:14px;font-size:13px}
+@media(max-width:980px){
+.cs nav button:not([aria-current]) span{display:none}
+.cs nav button:not([aria-current]){flex:0}
+.cs-body{grid-template-columns:minmax(0,58fr) minmax(0,42fr)}
+.cs main,.cs aside{padding:18px}
+}
+@media(max-width:720px){
+.cs{width:100vw;height:100dvh;border-radius:0}
+.cs-body{display:block;overflow:auto}
+.cs main,.cs aside{overflow:visible}
+.cs aside{border:0;border-top:1px solid var(--line)}
+.cs header,.cs footer{padding:12px 14px}
+.cs header h2{font-size:24px}
+.cs nav{margin-top:10px;gap:5px}
+.cs nav button{white-space:normal;line-height:1.2!important}
+.cs nav b{flex-shrink:0;width:24px;height:24px}
+.cs footer{display:grid;grid-template-columns:1fr 1.5fr;gap:6px;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.cs footer>span{display:none}
+.cs footer .btn{font-size:12px;padding:8px;min-height:40px}
+.cs-tiles,.cs-pair{grid-template-columns:1fr}
+.cs .cs-channel,.studio-tip{flex-wrap:wrap}
+.cs .cs-channel>div{width:100%}
+.cs :is(input:not([type=checkbox]),select,textarea){font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.cs *{transition:none!important;animation:none!important}}
+@media(max-width:720px){
+ .cs footer .btn:only-child,.cs footer .btn-primary:nth-child(4){grid-column:1/-1;justify-content:center}
+ .cs .cs-line input{flex:1}
+ .cs nav button:not([aria-current]){min-height:34px}
+}
+.cs .cs-line button.btn,.cs footer button.btn{justify-content:center}
+.cs .cs-line:has(input) button{flex-shrink:0}
+.studio-list .table-wrap{overflow:auto}
+.studio-list{scroll-margin-top:92px}
+.studio-list td:first-child{max-width:260px;overflow-wrap:anywhere;white-space:normal}
+.cs-extend{width:min(420px,94vw);margin:auto;padding:24px;border:0;border-radius:16px}
+.cs-extend[open]{display:grid;gap:16px}
+.cs-extend::backdrop{background:#201c1966}
+.cs-extend input{padding:10px;border:1px solid #dad5cf;border-radius:9px}
+.cs-extend p{margin:0;font-size:14px}

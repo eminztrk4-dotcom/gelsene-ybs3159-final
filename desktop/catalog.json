@@ -1,0 +1,3579 @@
+[
+  {
+    "id": "L0158",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-10-30"
+  },
+  {
+    "id": "L0461",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-10-30"
+  },
+  {
+    "id": "L0407",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-10-29"
+  },
+  {
+    "id": "L0024",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-10-28"
+  },
+  {
+    "id": "L0464",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0032",
+    "createdAt": "2026-10-27"
+  },
+  {
+    "id": "L0501",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-10-27"
+  },
+  {
+    "id": "L0008",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-10-26"
+  },
+  {
+    "id": "L0231",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0014",
+    "createdAt": "2026-10-26"
+  },
+  {
+    "id": "L0291",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0024",
+    "createdAt": "2026-10-26"
+  },
+  {
+    "id": "L0537",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-10-26"
+  },
+  {
+    "id": "L0020",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0007",
+    "createdAt": "2026-10-25"
+  },
+  {
+    "id": "L0006",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-10-23"
+  },
+  {
+    "id": "L0025",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-10-22"
+  },
+  {
+    "id": "L0204",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-10-21"
+  },
+  {
+    "id": "L0546",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0011",
+    "createdAt": "2026-10-18"
+  },
+  {
+    "id": "L0173",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0019",
+    "createdAt": "2026-10-17"
+  },
+  {
+    "id": "L0367",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-10-16"
+  },
+  {
+    "id": "L0203",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0004",
+    "createdAt": "2026-10-15"
+  },
+  {
+    "id": "L0027",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0013",
+    "createdAt": "2026-10-14"
+  },
+  {
+    "id": "L0138",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-10-14"
+  },
+  {
+    "id": "L0237",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-10-14"
+  },
+  {
+    "id": "L0056",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0008",
+    "createdAt": "2026-10-13"
+  },
+  {
+    "id": "L0189",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-10-13"
+  },
+  {
+    "id": "L0268",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0024",
+    "createdAt": "2026-10-13"
+  },
+  {
+    "id": "L0072",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-10-12"
+  },
+  {
+    "id": "L0122",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0001",
+    "createdAt": "2026-10-12"
+  },
+  {
+    "id": "L0243",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-10-12"
+  },
+  {
+    "id": "L0075",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-10-11"
+  },
+  {
+    "id": "L0107",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-10-11"
+  },
+  {
+    "id": "L0208",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0014",
+    "createdAt": "2026-10-10"
+  },
+  {
+    "id": "L0245",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-10-09"
+  },
+  {
+    "id": "L0314",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0018",
+    "createdAt": "2026-10-09"
+  },
+  {
+    "id": "L0560",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-10-09"
+  },
+  {
+    "id": "L0096",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-10-07"
+  },
+  {
+    "id": "L0145",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-10-07"
+  },
+  {
+    "id": "L0161",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-10-06"
+  },
+  {
+    "id": "L0200",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-10-06"
+  },
+  {
+    "id": "L0014",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-10-05"
+  },
+  {
+    "id": "L0066",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0013",
+    "createdAt": "2026-10-05"
+  },
+  {
+    "id": "L0034",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-10-04"
+  },
+  {
+    "id": "L0246",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-10-04"
+  },
+  {
+    "id": "L0272",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-10-03"
+  },
+  {
+    "id": "L0387",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-10-03"
+  },
+  {
+    "id": "L0037",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-10-02"
+  },
+  {
+    "id": "L0110",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-10-02"
+  },
+  {
+    "id": "L0452",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0002",
+    "createdAt": "2026-10-02"
+  },
+  {
+    "id": "L0474",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0019",
+    "createdAt": "2026-10-02"
+  },
+  {
+    "id": "L0183",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-10-01"
+  },
+  {
+    "id": "L0298",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-10-01"
+  },
+  {
+    "id": "L0307",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-10-01"
+  },
+  {
+    "id": "L0416",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-10-01"
+  },
+  {
+    "id": "L0481",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0011",
+    "createdAt": "2026-10-01"
+  },
+  {
+    "id": "L0142",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0024",
+    "createdAt": "2026-09-30"
+  },
+  {
+    "id": "L0182",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0006",
+    "createdAt": "2026-09-30"
+  },
+  {
+    "id": "L0422",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0005",
+    "createdAt": "2026-09-29"
+  },
+  {
+    "id": "L0147",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-09-27"
+  },
+  {
+    "id": "L0335",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-09-27"
+  },
+  {
+    "id": "L0218",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0020",
+    "createdAt": "2026-09-26"
+  },
+  {
+    "id": "L0276",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-09-26"
+  },
+  {
+    "id": "L0358",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-09-26"
+  },
+  {
+    "id": "L0418",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0005",
+    "createdAt": "2026-09-26"
+  },
+  {
+    "id": "L0002",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-09-25"
+  },
+  {
+    "id": "L0249",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0018",
+    "createdAt": "2026-09-25"
+  },
+  {
+    "id": "L0043",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-09-24"
+  },
+  {
+    "id": "L0105",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-09-24"
+  },
+  {
+    "id": "L0134",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0014",
+    "createdAt": "2026-09-24"
+  },
+  {
+    "id": "L0163",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-09-24"
+  },
+  {
+    "id": "L0371",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-09-24"
+  },
+  {
+    "id": "L0046",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0005",
+    "createdAt": "2026-09-23"
+  },
+  {
+    "id": "L0093",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0033",
+    "createdAt": "2026-09-22"
+  },
+  {
+    "id": "L0262",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0004",
+    "createdAt": "2026-09-21"
+  },
+  {
+    "id": "L0192",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-09-19"
+  },
+  {
+    "id": "L0009",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0032",
+    "createdAt": "2026-09-18"
+  },
+  {
+    "id": "L0194",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0011",
+    "createdAt": "2026-09-18"
+  },
+  {
+    "id": "L0281",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0008",
+    "createdAt": "2026-09-17"
+  },
+  {
+    "id": "L0064",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-09-16"
+  },
+  {
+    "id": "L0098",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-09-16"
+  },
+  {
+    "id": "L0286",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-09-16"
+  },
+  {
+    "id": "L0290",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-09-16"
+  },
+  {
+    "id": "L0420",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0029",
+    "createdAt": "2026-09-16"
+  },
+  {
+    "id": "L0015",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0029",
+    "createdAt": "2026-09-15"
+  },
+  {
+    "id": "L0097",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-09-15"
+  },
+  {
+    "id": "L0463",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0013",
+    "createdAt": "2026-09-13"
+  },
+  {
+    "id": "L0529",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0007",
+    "createdAt": "2026-09-13"
+  },
+  {
+    "id": "L0129",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0021",
+    "createdAt": "2026-09-11"
+  },
+  {
+    "id": "L0144",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-09-11"
+  },
+  {
+    "id": "L0275",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0011",
+    "createdAt": "2026-09-11"
+  },
+  {
+    "id": "L0172",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-09-09"
+  },
+  {
+    "id": "L0288",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0001",
+    "createdAt": "2026-09-09"
+  },
+  {
+    "id": "L0313",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-09-09"
+  },
+  {
+    "id": "L0495",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-09-09"
+  },
+  {
+    "id": "L0414",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0014",
+    "createdAt": "2026-09-08"
+  },
+  {
+    "id": "L0443",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0031",
+    "createdAt": "2026-09-08"
+  },
+  {
+    "id": "L0174",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-09-07"
+  },
+  {
+    "id": "L0494",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-09-07"
+  },
+  {
+    "id": "L0033",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-09-06"
+  },
+  {
+    "id": "L0293",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0011",
+    "createdAt": "2026-09-06"
+  },
+  {
+    "id": "L0401",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-09-05"
+  },
+  {
+    "id": "L0164",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-09-03"
+  },
+  {
+    "id": "L0364",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-09-02"
+  },
+  {
+    "id": "L0054",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0022",
+    "createdAt": "2026-08-29"
+  },
+  {
+    "id": "L0259",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-08-29"
+  },
+  {
+    "id": "L0356",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0001",
+    "createdAt": "2026-08-29"
+  },
+  {
+    "id": "L0366",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0019",
+    "createdAt": "2026-08-29"
+  },
+  {
+    "id": "L0436",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0024",
+    "createdAt": "2026-08-29"
+  },
+  {
+    "id": "L0547",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0007",
+    "createdAt": "2026-08-28"
+  },
+  {
+    "id": "L0167",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0022",
+    "createdAt": "2026-08-27"
+  },
+  {
+    "id": "L0191",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-08-27"
+  },
+  {
+    "id": "L0329",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0020",
+    "createdAt": "2026-08-26"
+  },
+  {
+    "id": "L0395",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-08-26"
+  },
+  {
+    "id": "L0453",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0001",
+    "createdAt": "2026-08-26"
+  },
+  {
+    "id": "L0124",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0014",
+    "createdAt": "2026-08-25"
+  },
+  {
+    "id": "L0199",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-08-25"
+  },
+  {
+    "id": "L0007",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0019",
+    "createdAt": "2026-08-23"
+  },
+  {
+    "id": "L0234",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-08-23"
+  },
+  {
+    "id": "L0386",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-08-23"
+  },
+  {
+    "id": "L0236",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-08-21"
+  },
+  {
+    "id": "L0102",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-08-20"
+  },
+  {
+    "id": "L0030",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-08-19"
+  },
+  {
+    "id": "L0466",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0015",
+    "createdAt": "2026-08-19"
+  },
+  {
+    "id": "L0304",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-08-17"
+  },
+  {
+    "id": "L0149",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-08-16"
+  },
+  {
+    "id": "L0277",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-08-15"
+  },
+  {
+    "id": "L0326",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0013",
+    "createdAt": "2026-08-14"
+  },
+  {
+    "id": "L0491",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0016",
+    "createdAt": "2026-08-14"
+  },
+  {
+    "id": "L0279",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-08-12"
+  },
+  {
+    "id": "L0477",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0020",
+    "createdAt": "2026-08-12"
+  },
+  {
+    "id": "L0508",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-08-12"
+  },
+  {
+    "id": "L0104",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-08-11"
+  },
+  {
+    "id": "L0187",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-08-10"
+  },
+  {
+    "id": "L0175",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-08-09"
+  },
+  {
+    "id": "L0351",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-08-09"
+  },
+  {
+    "id": "L0476",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-08-09"
+  },
+  {
+    "id": "L0045",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0005",
+    "createdAt": "2026-08-08"
+  },
+  {
+    "id": "L0004",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0001",
+    "createdAt": "2026-08-06"
+  },
+  {
+    "id": "L0119",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0024",
+    "createdAt": "2026-08-06"
+  },
+  {
+    "id": "L0160",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0033",
+    "createdAt": "2026-08-05"
+  },
+  {
+    "id": "L0225",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-08-05"
+  },
+  {
+    "id": "L0447",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0022",
+    "createdAt": "2026-08-04"
+  },
+  {
+    "id": "L0239",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0014",
+    "createdAt": "2026-08-03"
+  },
+  {
+    "id": "L0382",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0024",
+    "createdAt": "2026-08-03"
+  },
+  {
+    "id": "L0513",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-08-03"
+  },
+  {
+    "id": "L0073",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0008",
+    "createdAt": "2026-08-02"
+  },
+  {
+    "id": "L0370",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-08-01"
+  },
+  {
+    "id": "L0373",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-08-01"
+  },
+  {
+    "id": "L0108",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-07-31"
+  },
+  {
+    "id": "L0152",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-07-31"
+  },
+  {
+    "id": "L0550",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-07-30"
+  },
+  {
+    "id": "L0469",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-07-29"
+  },
+  {
+    "id": "L0548",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-07-29"
+  },
+  {
+    "id": "L0136",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0005",
+    "createdAt": "2026-07-28"
+  },
+  {
+    "id": "L0265",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0019",
+    "createdAt": "2026-07-28"
+  },
+  {
+    "id": "L0044",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-07-27"
+  },
+  {
+    "id": "L0210",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0019",
+    "createdAt": "2026-07-27"
+  },
+  {
+    "id": "L0379",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-07-27"
+  },
+  {
+    "id": "L0427",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0019",
+    "createdAt": "2026-07-27"
+  },
+  {
+    "id": "L0193",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-07-26"
+  },
+  {
+    "id": "L0318",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0015",
+    "createdAt": "2026-07-26"
+  },
+  {
+    "id": "L0372",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-07-26"
+  },
+  {
+    "id": "L0454",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-07-26"
+  },
+  {
+    "id": "L0394",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-07-25"
+  },
+  {
+    "id": "L0221",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-07-24"
+  },
+  {
+    "id": "L0287",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-07-24"
+  },
+  {
+    "id": "L0429",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0004",
+    "createdAt": "2026-07-24"
+  },
+  {
+    "id": "L0131",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-07-23"
+  },
+  {
+    "id": "L0346",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0003",
+    "createdAt": "2026-07-23"
+  },
+  {
+    "id": "L0497",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-07-23"
+  },
+  {
+    "id": "L0500",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-07-23"
+  },
+  {
+    "id": "L0169",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0013",
+    "createdAt": "2026-07-19"
+  },
+  {
+    "id": "L0468",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-07-18"
+  },
+  {
+    "id": "L0359",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-07-17"
+  },
+  {
+    "id": "L0305",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0003",
+    "createdAt": "2026-07-16"
+  },
+  {
+    "id": "L0308",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-07-16"
+  },
+  {
+    "id": "L0021",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-07-15"
+  },
+  {
+    "id": "L0140",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-07-15"
+  },
+  {
+    "id": "L0480",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0024",
+    "createdAt": "2026-07-14"
+  },
+  {
+    "id": "L0545",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0020",
+    "createdAt": "2026-07-14"
+  },
+  {
+    "id": "L0035",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-07-13"
+  },
+  {
+    "id": "L0101",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-07-13"
+  },
+  {
+    "id": "L0348",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0002",
+    "createdAt": "2026-07-13"
+  },
+  {
+    "id": "L0409",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0011",
+    "createdAt": "2026-07-13"
+  },
+  {
+    "id": "L0449",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-07-13"
+  },
+  {
+    "id": "L0534",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-07-11"
+  },
+  {
+    "id": "L0406",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-07-10"
+  },
+  {
+    "id": "L0460",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-07-09"
+  },
+  {
+    "id": "L0499",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0013",
+    "createdAt": "2026-07-08"
+  },
+  {
+    "id": "L0047",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-07-07"
+  },
+  {
+    "id": "L0099",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-07-07"
+  },
+  {
+    "id": "L0232",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-07-06"
+  },
+  {
+    "id": "L0312",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0002",
+    "createdAt": "2026-07-06"
+  },
+  {
+    "id": "L0490",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-07-06"
+  },
+  {
+    "id": "L0123",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-07-05"
+  },
+  {
+    "id": "L0361",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-07-05"
+  },
+  {
+    "id": "L0516",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-07-05"
+  },
+  {
+    "id": "L0185",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-07-04"
+  },
+  {
+    "id": "L0487",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-07-04"
+  },
+  {
+    "id": "L0001",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-07-03"
+  },
+  {
+    "id": "L0036",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-07-03"
+  },
+  {
+    "id": "L0252",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-07-03"
+  },
+  {
+    "id": "L0284",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-07-03"
+  },
+  {
+    "id": "L0337",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-07-03"
+  },
+  {
+    "id": "L0445",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0013",
+    "createdAt": "2026-07-03"
+  },
+  {
+    "id": "L0535",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0019",
+    "createdAt": "2026-07-02"
+  },
+  {
+    "id": "L0556",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-06-30"
+  },
+  {
+    "id": "L0111",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0016",
+    "createdAt": "2026-06-29"
+  },
+  {
+    "id": "L0431",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-06-29"
+  },
+  {
+    "id": "L0148",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-06-27"
+  },
+  {
+    "id": "L0334",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-06-27"
+  },
+  {
+    "id": "L0396",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0016",
+    "createdAt": "2026-06-26"
+  },
+  {
+    "id": "L0089",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-06-24"
+  },
+  {
+    "id": "L0195",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-06-24"
+  },
+  {
+    "id": "L0478",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-06-24"
+  },
+  {
+    "id": "L0505",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-06-24"
+  },
+  {
+    "id": "L0482",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0008",
+    "createdAt": "2026-06-23"
+  },
+  {
+    "id": "L0127",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0001",
+    "createdAt": "2026-06-22"
+  },
+  {
+    "id": "L0328",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-06-22"
+  },
+  {
+    "id": "L0523",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-06-22"
+  },
+  {
+    "id": "L0190",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-06-20"
+  },
+  {
+    "id": "L0522",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0019",
+    "createdAt": "2026-06-19"
+  },
+  {
+    "id": "L0018",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0002",
+    "createdAt": "2026-06-18"
+  },
+  {
+    "id": "L0294",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0004",
+    "createdAt": "2026-06-18"
+  },
+  {
+    "id": "L0435",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-06-18"
+  },
+  {
+    "id": "L0509",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0032",
+    "createdAt": "2026-06-18"
+  },
+  {
+    "id": "L0532",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0014",
+    "createdAt": "2026-06-16"
+  },
+  {
+    "id": "L0068",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "L0213",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0014",
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "L0331",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "L0299",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0031",
+    "createdAt": "2026-06-13"
+  },
+  {
+    "id": "L0442",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0033",
+    "createdAt": "2026-06-12"
+  },
+  {
+    "id": "L0016",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0026",
+    "createdAt": "2026-06-11"
+  },
+  {
+    "id": "L0159",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-06-11"
+  },
+  {
+    "id": "L0254",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-06-10"
+  },
+  {
+    "id": "L0352",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-06-10"
+  },
+  {
+    "id": "L0384",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0025",
+    "createdAt": "2026-06-09"
+  },
+  {
+    "id": "L0255",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0019",
+    "createdAt": "2026-06-08"
+  },
+  {
+    "id": "L0330",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0026",
+    "createdAt": "2026-06-07"
+  },
+  {
+    "id": "L0558",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-06-06"
+  },
+  {
+    "id": "L0181",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0011",
+    "createdAt": "2026-06-05"
+  },
+  {
+    "id": "L0515",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-06-05"
+  },
+  {
+    "id": "L0311",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0013",
+    "createdAt": "2026-06-03"
+  },
+  {
+    "id": "L0357",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-06-01"
+  },
+  {
+    "id": "L0423",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-06-01"
+  },
+  {
+    "id": "L0250",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-05-31"
+  },
+  {
+    "id": "L0450",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-05-31"
+  },
+  {
+    "id": "L0467",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-05-31"
+  },
+  {
+    "id": "L0441",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0013",
+    "createdAt": "2026-05-28"
+  },
+  {
+    "id": "L0536",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0033",
+    "createdAt": "2026-05-27"
+  },
+  {
+    "id": "L0347",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-05-26"
+  },
+  {
+    "id": "L0350",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-05-26"
+  },
+  {
+    "id": "L0489",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-05-25"
+  },
+  {
+    "id": "L0143",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-05-24"
+  },
+  {
+    "id": "L0128",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-05-23"
+  },
+  {
+    "id": "L0339",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0016",
+    "createdAt": "2026-05-23"
+  },
+  {
+    "id": "L0369",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-05-22"
+  },
+  {
+    "id": "L0319",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-05-21"
+  },
+  {
+    "id": "L0349",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-05-21"
+  },
+  {
+    "id": "L0391",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0019",
+    "createdAt": "2026-05-21"
+  },
+  {
+    "id": "L0403",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-05-20"
+  },
+  {
+    "id": "L0458",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-05-20"
+  },
+  {
+    "id": "L0419",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-05-18"
+  },
+  {
+    "id": "L0336",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0020",
+    "createdAt": "2026-05-17"
+  },
+  {
+    "id": "L0390",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-05-17"
+  },
+  {
+    "id": "L0150",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0003",
+    "createdAt": "2026-05-16"
+  },
+  {
+    "id": "L0013",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0024",
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "L0408",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0015",
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "L0109",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-05-14"
+  },
+  {
+    "id": "L0553",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0021",
+    "createdAt": "2026-05-14"
+  },
+  {
+    "id": "L0058",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-05-13"
+  },
+  {
+    "id": "L0062",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-05-13"
+  },
+  {
+    "id": "L0114",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-05-13"
+  },
+  {
+    "id": "L0132",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-05-13"
+  },
+  {
+    "id": "L0475",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-05-13"
+  },
+  {
+    "id": "L0526",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-05-13"
+  },
+  {
+    "id": "L0437",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-05-12"
+  },
+  {
+    "id": "L0201",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-05-11"
+  },
+  {
+    "id": "L0440",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-05-11"
+  },
+  {
+    "id": "L0544",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-05-11"
+  },
+  {
+    "id": "L0011",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-05-10"
+  },
+  {
+    "id": "L0074",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-05-09"
+  },
+  {
+    "id": "L0444",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-05-09"
+  },
+  {
+    "id": "L0512",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0029",
+    "createdAt": "2026-05-09"
+  },
+  {
+    "id": "L0118",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0014",
+    "createdAt": "2026-05-08"
+  },
+  {
+    "id": "L0483",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-05-08"
+  },
+  {
+    "id": "L0485",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-05-08"
+  },
+  {
+    "id": "L0539",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-05-08"
+  },
+  {
+    "id": "L0542",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0022",
+    "createdAt": "2026-05-08"
+  },
+  {
+    "id": "L0338",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0022",
+    "createdAt": "2026-05-07"
+  },
+  {
+    "id": "L0343",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0019",
+    "createdAt": "2026-05-06"
+  },
+  {
+    "id": "L0253",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0022",
+    "createdAt": "2026-05-05"
+  },
+  {
+    "id": "L0393",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0011",
+    "createdAt": "2026-05-05"
+  },
+  {
+    "id": "L0397",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0015",
+    "createdAt": "2026-05-05"
+  },
+  {
+    "id": "L0434",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0007",
+    "createdAt": "2026-05-05"
+  },
+  {
+    "id": "L0389",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "L0533",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0026",
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "L0005",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-05-03"
+  },
+  {
+    "id": "L0229",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-05-03"
+  },
+  {
+    "id": "L0186",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-05-01"
+  },
+  {
+    "id": "L0094",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-04-30"
+  },
+  {
+    "id": "L0345",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-04-30"
+  },
+  {
+    "id": "L0456",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-04-30"
+  },
+  {
+    "id": "L0292",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0007",
+    "createdAt": "2026-04-29"
+  },
+  {
+    "id": "L0091",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-04-28"
+  },
+  {
+    "id": "L0385",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0028",
+    "createdAt": "2026-04-28"
+  },
+  {
+    "id": "L0511",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0019",
+    "createdAt": "2026-04-28"
+  },
+  {
+    "id": "L0067",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0018",
+    "createdAt": "2026-04-27"
+  },
+  {
+    "id": "L0070",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-04-27"
+  },
+  {
+    "id": "L0388",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0008",
+    "createdAt": "2026-04-27"
+  },
+  {
+    "id": "L0527",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-04-27"
+  },
+  {
+    "id": "L0078",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-04-26"
+  },
+  {
+    "id": "L0176",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-04-25"
+  },
+  {
+    "id": "L0378",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0015",
+    "createdAt": "2026-04-25"
+  },
+  {
+    "id": "L0065",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0013",
+    "createdAt": "2026-04-24"
+  },
+  {
+    "id": "L0295",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-04-24"
+  },
+  {
+    "id": "L0404",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-04-23"
+  },
+  {
+    "id": "L0392",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-04-22"
+  },
+  {
+    "id": "L0324",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-04-21"
+  },
+  {
+    "id": "L0086",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-04-18"
+  },
+  {
+    "id": "L0528",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0001",
+    "createdAt": "2026-04-18"
+  },
+  {
+    "id": "L0519",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0004",
+    "createdAt": "2026-04-17"
+  },
+  {
+    "id": "L0559",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-04-16"
+  },
+  {
+    "id": "L0209",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0024",
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "L0202",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0001",
+    "createdAt": "2026-04-14"
+  },
+  {
+    "id": "L0520",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0005",
+    "createdAt": "2026-04-14"
+  },
+  {
+    "id": "L0137",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-04-12"
+  },
+  {
+    "id": "L0197",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-04-12"
+  },
+  {
+    "id": "L0297",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0014",
+    "createdAt": "2026-04-12"
+  },
+  {
+    "id": "L0439",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0031",
+    "createdAt": "2026-04-12"
+  },
+  {
+    "id": "L0220",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-04-11"
+  },
+  {
+    "id": "L0325",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-04-11"
+  },
+  {
+    "id": "L0151",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0031",
+    "createdAt": "2026-04-10"
+  },
+  {
+    "id": "L0217",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-04-10"
+  },
+  {
+    "id": "L0242",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0011",
+    "createdAt": "2026-04-10"
+  },
+  {
+    "id": "L0417",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-04-10"
+  },
+  {
+    "id": "L0057",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0001",
+    "createdAt": "2026-04-08"
+  },
+  {
+    "id": "L0251",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-04-08"
+  },
+  {
+    "id": "L0238",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0001",
+    "createdAt": "2026-04-07"
+  },
+  {
+    "id": "L0492",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0031",
+    "createdAt": "2026-04-07"
+  },
+  {
+    "id": "L0121",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-04-06"
+  },
+  {
+    "id": "L0264",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0022",
+    "createdAt": "2026-04-06"
+  },
+  {
+    "id": "L0092",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0020",
+    "createdAt": "2026-04-05"
+  },
+  {
+    "id": "L0212",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-04-03"
+  },
+  {
+    "id": "L0266",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0008",
+    "createdAt": "2026-04-03"
+  },
+  {
+    "id": "L0374",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-04-03"
+  },
+  {
+    "id": "L0503",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-04-03"
+  },
+  {
+    "id": "L0115",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0033",
+    "createdAt": "2026-04-02"
+  },
+  {
+    "id": "L0179",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-04-01"
+  },
+  {
+    "id": "L0375",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0019",
+    "createdAt": "2026-04-01"
+  },
+  {
+    "id": "L0383",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-03-31"
+  },
+  {
+    "id": "L0446",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-03-31"
+  },
+  {
+    "id": "L0178",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0028",
+    "createdAt": "2026-03-30"
+  },
+  {
+    "id": "L0472",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-03-30"
+  },
+  {
+    "id": "L0069",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0026",
+    "createdAt": "2026-03-29"
+  },
+  {
+    "id": "L0428",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-03-28"
+  },
+  {
+    "id": "L0076",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-03-27"
+  },
+  {
+    "id": "L0059",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-03-26"
+  },
+  {
+    "id": "L0155",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0032",
+    "createdAt": "2026-03-26"
+  },
+  {
+    "id": "L0023",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-03-24"
+  },
+  {
+    "id": "L0038",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0019",
+    "createdAt": "2026-03-24"
+  },
+  {
+    "id": "L0061",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-03-24"
+  },
+  {
+    "id": "L0022",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0005",
+    "createdAt": "2026-03-23"
+  },
+  {
+    "id": "L0215",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-03-23"
+  },
+  {
+    "id": "L0247",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-03-23"
+  },
+  {
+    "id": "L0321",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-03-23"
+  },
+  {
+    "id": "L0473",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0004",
+    "createdAt": "2026-03-23"
+  },
+  {
+    "id": "L0486",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0022",
+    "createdAt": "2026-03-22"
+  },
+  {
+    "id": "L0531",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0005",
+    "createdAt": "2026-03-21"
+  },
+  {
+    "id": "L0457",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-03-19"
+  },
+  {
+    "id": "L0484",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0026",
+    "createdAt": "2026-03-19"
+  },
+  {
+    "id": "L0051",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-03-18"
+  },
+  {
+    "id": "L0100",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-03-18"
+  },
+  {
+    "id": "L0222",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0018",
+    "createdAt": "2026-03-18"
+  },
+  {
+    "id": "L0554",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0013",
+    "createdAt": "2026-03-18"
+  },
+  {
+    "id": "L0530",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-03-17"
+  },
+  {
+    "id": "L0233",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-03-16"
+  },
+  {
+    "id": "L0400",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0019",
+    "createdAt": "2026-03-16"
+  },
+  {
+    "id": "L0424",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0014",
+    "createdAt": "2026-03-16"
+  },
+  {
+    "id": "L0029",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0005",
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "L0433",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0021",
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "L0399",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0005",
+    "createdAt": "2026-03-14"
+  },
+  {
+    "id": "L0504",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0002",
+    "createdAt": "2026-03-14"
+  },
+  {
+    "id": "L0039",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0020",
+    "createdAt": "2026-03-13"
+  },
+  {
+    "id": "L0049",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0001",
+    "createdAt": "2026-03-13"
+  },
+  {
+    "id": "L0088",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0026",
+    "createdAt": "2026-03-13"
+  },
+  {
+    "id": "L0263",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-03-13"
+  },
+  {
+    "id": "L0306",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0006",
+    "createdAt": "2026-03-13"
+  },
+  {
+    "id": "L0327",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-03-13"
+  },
+  {
+    "id": "L0248",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0024",
+    "createdAt": "2026-03-12"
+  },
+  {
+    "id": "L0214",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0031",
+    "createdAt": "2026-03-11"
+  },
+  {
+    "id": "L0296",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0003",
+    "createdAt": "2026-03-11"
+  },
+  {
+    "id": "L0353",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-03-11"
+  },
+  {
+    "id": "L0041",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-03-10"
+  },
+  {
+    "id": "L0087",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-03-10"
+  },
+  {
+    "id": "L0479",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-03-09"
+  },
+  {
+    "id": "L0205",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-03-08"
+  },
+  {
+    "id": "L0303",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-03-08"
+  },
+  {
+    "id": "L0322",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-03-08"
+  },
+  {
+    "id": "L0230",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0011",
+    "createdAt": "2026-03-07"
+  },
+  {
+    "id": "L0139",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0023",
+    "createdAt": "2026-03-05"
+  },
+  {
+    "id": "L0269",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-03-05"
+  },
+  {
+    "id": "L0368",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0008",
+    "createdAt": "2026-03-05"
+  },
+  {
+    "id": "L0462",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0013",
+    "createdAt": "2026-03-05"
+  },
+  {
+    "id": "L0354",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0015",
+    "createdAt": "2026-03-04"
+  },
+  {
+    "id": "L0355",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0020",
+    "createdAt": "2026-03-03"
+  },
+  {
+    "id": "L0053",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-03-02"
+  },
+  {
+    "id": "L0083",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-03-02"
+  },
+  {
+    "id": "L0146",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-03-01"
+  },
+  {
+    "id": "L0300",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0013",
+    "createdAt": "2026-03-01"
+  },
+  {
+    "id": "L0012",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-02-28"
+  },
+  {
+    "id": "L0207",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0015",
+    "createdAt": "2026-02-28"
+  },
+  {
+    "id": "L0274",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0001",
+    "createdAt": "2026-02-28"
+  },
+  {
+    "id": "L0282",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0016",
+    "createdAt": "2026-02-27"
+  },
+  {
+    "id": "L0507",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0014",
+    "createdAt": "2026-02-27"
+  },
+  {
+    "id": "L0028",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0001",
+    "createdAt": "2026-02-26"
+  },
+  {
+    "id": "L0166",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0007",
+    "createdAt": "2026-02-25"
+  },
+  {
+    "id": "L0063",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-02-24"
+  },
+  {
+    "id": "L0363",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-02-24"
+  },
+  {
+    "id": "L0451",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0026",
+    "createdAt": "2026-02-24"
+  },
+  {
+    "id": "L0135",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0014",
+    "createdAt": "2026-02-22"
+  },
+  {
+    "id": "L0223",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-02-22"
+  },
+  {
+    "id": "L0117",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0003",
+    "createdAt": "2026-02-20"
+  },
+  {
+    "id": "L0557",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-02-19"
+  },
+  {
+    "id": "L0471",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0020",
+    "createdAt": "2026-02-18"
+  },
+  {
+    "id": "L0540",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0032",
+    "createdAt": "2026-02-18"
+  },
+  {
+    "id": "L0398",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-02-17"
+  },
+  {
+    "id": "L0525",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-02-16"
+  },
+  {
+    "id": "L0048",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "L0310",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "L0116",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-02-14"
+  },
+  {
+    "id": "L0541",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-02-14"
+  },
+  {
+    "id": "L0198",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-02-13"
+  },
+  {
+    "id": "L0206",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0019",
+    "createdAt": "2026-02-13"
+  },
+  {
+    "id": "L0258",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-02-13"
+  },
+  {
+    "id": "L0430",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-02-13"
+  },
+  {
+    "id": "L0517",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0021",
+    "createdAt": "2026-02-13"
+  },
+  {
+    "id": "L0026",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0008",
+    "createdAt": "2026-02-12"
+  },
+  {
+    "id": "L0283",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-02-11"
+  },
+  {
+    "id": "L0421",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-02-11"
+  },
+  {
+    "id": "L0377",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-02-10"
+  },
+  {
+    "id": "L0405",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-02-10"
+  },
+  {
+    "id": "L0426",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-02-10"
+  },
+  {
+    "id": "L0153",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-02-09"
+  },
+  {
+    "id": "L0156",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-02-09"
+  },
+  {
+    "id": "L0226",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0001",
+    "createdAt": "2026-02-09"
+  },
+  {
+    "id": "L0510",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0013",
+    "createdAt": "2026-02-09"
+  },
+  {
+    "id": "L0125",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-02-07"
+  },
+  {
+    "id": "L0362",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-02-07"
+  },
+  {
+    "id": "L0019",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0020",
+    "createdAt": "2026-02-06"
+  },
+  {
+    "id": "L0224",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-02-06"
+  },
+  {
+    "id": "L0157",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-02-05"
+  },
+  {
+    "id": "L0365",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-02-05"
+  },
+  {
+    "id": "L0376",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-02-05"
+  },
+  {
+    "id": "L0518",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0002",
+    "createdAt": "2026-02-05"
+  },
+  {
+    "id": "L0412",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-02-04"
+  },
+  {
+    "id": "L0496",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0014",
+    "createdAt": "2026-02-03"
+  },
+  {
+    "id": "L0171",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-02-01"
+  },
+  {
+    "id": "L0103",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0018",
+    "createdAt": "2026-01-31"
+  },
+  {
+    "id": "L0227",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-01-31"
+  },
+  {
+    "id": "L0271",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-01-31"
+  },
+  {
+    "id": "L0301",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-01-31"
+  },
+  {
+    "id": "L0502",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-01-30"
+  },
+  {
+    "id": "L0010",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0006",
+    "createdAt": "2026-01-29"
+  },
+  {
+    "id": "L0040",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0014",
+    "createdAt": "2026-01-28"
+  },
+  {
+    "id": "L0042",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0018",
+    "createdAt": "2026-01-28"
+  },
+  {
+    "id": "L0112",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-01-28"
+  },
+  {
+    "id": "L0126",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-01-28"
+  },
+  {
+    "id": "L0309",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-01-28"
+  },
+  {
+    "id": "L0380",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0001",
+    "createdAt": "2026-01-28"
+  },
+  {
+    "id": "L0113",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-01-26"
+  },
+  {
+    "id": "L0031",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "İşletme 0017",
+    "createdAt": "2026-01-25"
+  },
+  {
+    "id": "L0120",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0011",
+    "createdAt": "2026-01-25"
+  },
+  {
+    "id": "L0506",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0031",
+    "createdAt": "2026-01-25"
+  },
+  {
+    "id": "L0188",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-01-24"
+  },
+  {
+    "id": "L0196",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-01-24"
+  },
+  {
+    "id": "L0302",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "Topluluk 0005",
+    "createdAt": "2026-01-24"
+  },
+  {
+    "id": "L0315",
+    "title": "Fotoğraf yürüyüşü",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-01-24"
+  },
+  {
+    "id": "L0050",
+    "title": "Müzik topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0033",
+    "createdAt": "2026-01-23"
+  },
+  {
+    "id": "L0413",
+    "title": "Sinema öğrenci fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0013",
+    "createdAt": "2026-01-22"
+  },
+  {
+    "id": "L0514",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-01-22"
+  },
+  {
+    "id": "L0154",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-01-21"
+  },
+  {
+    "id": "L0524",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-01-21"
+  },
+  {
+    "id": "L0095",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0029",
+    "createdAt": "2026-01-20"
+  },
+  {
+    "id": "L0216",
+    "title": "Atölye erken kayıt indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0011",
+    "createdAt": "2026-01-18"
+  },
+  {
+    "id": "L0438",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-01-18"
+  },
+  {
+    "id": "L0106",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-01-17"
+  },
+  {
+    "id": "L0141",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0012",
+    "createdAt": "2026-01-17"
+  },
+  {
+    "id": "L0017",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0022",
+    "createdAt": "2026-01-16"
+  },
+  {
+    "id": "L0032",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0016",
+    "createdAt": "2026-01-16"
+  },
+  {
+    "id": "L0170",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-01-16"
+  },
+  {
+    "id": "L0381",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-01-16"
+  },
+  {
+    "id": "L0498",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0010",
+    "createdAt": "2026-01-16"
+  },
+  {
+    "id": "L0082",
+    "title": "Kampüs tanışma buluşması",
+    "category": "Etkinlik",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "L0090",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "İşletme 0018",
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "L0341",
+    "title": "Masa oyunu buluşması",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0030",
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "L0316",
+    "title": "Birlikte kahve ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0010",
+    "createdAt": "2026-01-14"
+  },
+  {
+    "id": "L0402",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-01-14"
+  },
+  {
+    "id": "L0543",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0012",
+    "createdAt": "2026-01-13"
+  },
+  {
+    "id": "L0003",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0009",
+    "createdAt": "2026-01-12"
+  },
+  {
+    "id": "L0084",
+    "title": "Konser arkadaşı ilanı",
+    "category": "Sosyalleşme",
+    "owner": "İşletme 0004",
+    "createdAt": "2026-01-12"
+  },
+  {
+    "id": "L0555",
+    "title": "Yazılım topluluğu söyleşisi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0022",
+    "createdAt": "2026-01-12"
+  },
+  {
+    "id": "L0538",
+    "title": "Otogar–merkez ortak yolculuk ilanı",
+    "category": "Rota paylaşımı",
+    "owner": "Topluluk 0023",
+    "createdAt": "2026-01-10"
+  },
+  {
+    "id": "L0077",
+    "title": "Seramik atölyesi",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0009",
+    "createdAt": "2026-01-08"
+  },
+  {
+    "id": "L0488",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-01-07"
+  },
+  {
+    "id": "L0060",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-01-06"
+  },
+  {
+    "id": "L0411",
+    "title": "Öğrenci kahve indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0021",
+    "createdAt": "2026-01-06"
+  },
+  {
+    "id": "L0280",
+    "title": "Yazılım topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0027",
+    "createdAt": "2026-01-04"
+  },
+  {
+    "id": "L0410",
+    "title": "Fotoğrafçılık topluluğu tanıtımı",
+    "category": "Topluluk",
+    "owner": "Topluluk 0017",
+    "createdAt": "2026-01-04"
+  },
+  {
+    "id": "L0415",
+    "title": "İki kişilik tatlı fırsatı",
+    "category": "Kampanya",
+    "owner": "İşletme 0007",
+    "createdAt": "2026-01-04"
+  },
+  {
+    "id": "L0168",
+    "title": "Alternatif müzik akşamı",
+    "category": "Etkinlik",
+    "owner": "İşletme 0016",
+    "createdAt": "2026-01-03"
+  },
+  {
+    "id": "L0521",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0024",
+    "createdAt": "2026-01-03"
+  },
+  {
+    "id": "L0244",
+    "title": "Yerel kitapçı indirimi",
+    "category": "Kampanya",
+    "owner": "İşletme 0008",
+    "createdAt": "2026-01-02"
+  },
+  {
+    "id": "L0323",
+    "title": "Hafta içi menü avantajı",
+    "category": "Kampanya",
+    "owner": "İşletme 0003",
+    "createdAt": "2026-01-02"
+  }
+]

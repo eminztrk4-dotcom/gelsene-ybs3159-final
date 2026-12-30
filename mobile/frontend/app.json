@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Gelsene",
+    "slug": "gelsene-mobile",
+    "scheme": "gelsene",
+    "version": "0.1.0",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Etkinlik için bir kapak görseli seçmene izin ver.",
+          "cameraPermission": "Bak bi. için fotoğraf çekmene izin ver.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-font",
+      "expo-video",
+      "expo-router",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ]
+  }
+}

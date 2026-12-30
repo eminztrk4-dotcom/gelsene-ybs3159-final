@@ -1,0 +1,30 @@
+export const loginTheme = {
+  colors: {
+    cream: '#FFF9F1', ink: '#271D18', edge: '#E9DDD1', white: '#FFFFFF',
+    secondary: '#70635A', field: '#FFFFFF', orange: '#FF6B35', peach: '#FFE8DD',
+    deep: '#A63815', buttonText: '#24150D', error: '#A12317',
+    gradient: ['#35170612', '#4A200800', '#FFCEA3'] as const,
+  },
+  glass: {
+    surface: 'glass' as 'glass' | 'solid',
+    intensity: 23, tint: 'light', radius: 28, borderWidth: 1,
+    fill: 'rgba(255,239,227,0.40)', androidFill: 'rgba(255,239,227,0.53)',
+    opaque: '#FFF6F0', lightWash: 'rgba(255,246,240,0.10)', border: 'rgba(255,255,255,0.75)',
+    ink: '#2B1409', secondary: '#6B4A3A', orange: '#FF6B2C', signup: '#A63815',
+    input: 'rgba(255,255,255,0.7)', inputBorder: 'rgba(255,255,255,0.9)', inputRadius: 15,
+    google: 'rgba(255,255,255,0.7)',
+    backdropGradient: ['#35170612', '#4A200800', '#FFCEA380'] as const,
+  },
+  motion: {
+    haptics: true, primaryScale: 0.96, secondaryScale: 0.97, iconScale: 0.85, iconRotation: 8,
+    spring: { damping: 18, stiffness: 220, mass: 0.6, overshootClamping: true },
+    pressMs: 120, focusMs: 150, tabMs: 180, rippleMs: 350, fadeMs: 150, shakeStepMs: 43,
+    primaryPressed: '#FFD8C5', secondaryPressed: 'rgba(255,255,255,0.28)',
+    ripple: 'rgba(255,255,255,0.32)', linkOpacity: 0.6, reducedOpacity: 0.8,
+    focusGlow: 0.15, shake: [-5, 5, -4, 4, -2, 2, 0],
+  },
+  spacing: { label: 6, field: 12, section: 16, content: 20, edge: 12 },
+  radius: { card: 32, field: 18 },
+  type: { text: 'Inter', strong: 'InterBold' },
+  size: { logo: 44, heading: 26, body: 14, input: 16, control: 50, cardWidth: 440 },
+} as const;

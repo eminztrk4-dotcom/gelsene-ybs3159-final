@@ -1,0 +1,12 @@
+.cf,.cf form,.cf-box,.cf label{display:grid;gap:14px;min-width:0;overflow-wrap:anywhere}
+.cf-box{padding:22px;align-content:start}
+.cf h2{font-size:23px}.cf p,.cf-stats span{font-size:13px;color:#555964}
+.cf-fields,.cf-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px}
+.cf-stats{grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));background:white;border:1px solid #e6e3df;border-radius:14px;padding:18px}
+.cf-stats strong{display:block;font-size:24px;margin-top:6px}
+.cf-actions,.cf .cf-check{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cf label{font-size:13px;font-weight:600;gap:6px}
+.cf input:not([type=checkbox]),.cf select,.cf textarea{background:white;border:1px solid #ccc8c3;border-radius:9px;padding:10px;width:100%;min-width:0;font:inherit;font-weight:400}
+.cf textarea{min-height:100px}.cf article{padding:14px 0;border-top:1px solid #ebe8e3}.cf article p{margin:8px 0}
+.cf .btn{justify-self:start;min-height:40px}.cf :focus-visible{outline:3px solid #b84513;outline-offset:2px}
+.cf-bar{display:grid;grid-template-columns: minmax(90px,1fr) 2fr auto;gap:12px;align-items:center;font-size:13px}.cf meter{width:100%}.cf [role=alert]{color:#a22b12;background:#ffede4;padding:12px;border-radius:10px}

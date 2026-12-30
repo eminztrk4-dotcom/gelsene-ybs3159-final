@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fffaf6" />
+  <meta name="description" content="Bandırma'da birlikte yaşanacak anlar: oyun gecesi, Sagopa Kajmer konseri ve Sapanca gezisi." />
+  <title>Etkinlikler · Gelsene</title>
+  <link rel="icon" type="image/png" href="./assets/gelsene-tab-photoroom.png?v=1" />
+  <script>try{if(localStorage.getItem("gelsene-theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <style>
+    .events-page{width:min(100% - 80px,1320px);margin:auto;padding:clamp(68px,9vw,126px) 0 96px}
+    .events-layout{display:grid;grid-template-columns:minmax(280px,.83fr) minmax(0,1.17fr);align-items:center;gap:clamp(48px,8vw,120px)}
+    .events-copy{max-width:490px}.events-kicker{margin:0 0 21px;color:var(--orange-dark);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .events-title{margin:0;color:var(--ink);font:900 clamp(64px,9vw,116px)/.88 var(--font-display);letter-spacing:-.085em}
+    .events-title em{display:block;color:var(--orange);font-style:normal}
+    .events-intro{max-width:440px;margin:25px 0 32px;color:var(--ink-soft);font-size:16px;line-height:1.75}
+    .events-stage{position:relative;min-width:0;padding:10px 0 46px}
+    .event-track{position:relative;width:min(82%,380px);aspect-ratio:4/5;margin:0 auto;perspective:1100px;touch-action:pan-y}
+    .event-card{--card-x:0px;--card-y:0px;--card-rotate:0deg;--card-scale:1;position:absolute;inset:0;overflow:hidden;width:100%;height:100%;border:1px solid rgba(25,25,29,.09);border-radius:22px;background:var(--paper-warm);box-shadow:0 22px 55px rgba(54,39,31,.14);transform:translate3d(var(--card-x),var(--card-y),0) rotate(var(--card-rotate)) scale(var(--card-scale));transition:transform .32s var(--ease-out),box-shadow .32s,border-color .32s;will-change:transform;isolation:isolate}
+    .event-card.is-active{z-index:4;box-shadow:0 26px 60px rgba(54,39,31,.2)}
+    .event-card.is-leaving-next,.event-card.is-leaving-prev{z-index:1;pointer-events:none;transition:transform .5s var(--ease-out),box-shadow .5s;}
+    .event-card.is-leaving-next{--card-x:16px;--card-y:26px;--card-rotate:-5deg;--card-scale:.89}
+    .event-card.is-leaving-prev{--card-x:-16px;--card-y:26px;--card-rotate:5deg;--card-scale:.89}
+    .event-card:hover,.event-card:focus-within{box-shadow:0 26px 60px rgba(54,39,31,.22)}
+    .event-card:not(.is-active){pointer-events:none}
+    .event-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease-out)}.event-card:hover .event-image{transform:scale(1.045)}
+    .event-card:after{position:absolute;inset:35% 0 0;z-index:0;background:linear-gradient(180deg,transparent,rgba(13,12,13,.12) 10%,rgba(13,12,13,.88));content:""}
+    .event-card-copy{position:absolute;right:16px;bottom:17px;left:16px;z-index:1;color:white;text-shadow:0 1px 12px #0008}
+    .event-organizer{display:block;margin-bottom:7px;font-size:9px;font-weight:700;letter-spacing:.11em;line-height:1.4;text-transform:uppercase}
+    .event-card h2{margin:0 0 8px;font:800 clamp(18px,2vw,25px)/1.02 var(--font-display);letter-spacing:-.055em}
+    .event-date{margin:0;color:rgba(255,255,255,.92);font-size:12px;font-weight:650;line-height:1.4}
+    .event-controls{position:absolute;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:center;gap:20px}
+    .event-arrow{display:grid;width:38px;height:38px;place-items:center;border:1px solid var(--rule);border-radius:50%;background:var(--paper-warm);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,color .2s,transform .2s}
+    .event-arrow:hover{transform:translateY(-2px);border-color:var(--orange);background:var(--orange);color:white}.event-arrow:focus-visible{outline:2px solid var(--orange-dark);outline-offset:3px}.event-arrow svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .event-arrow:disabled{border-color:var(--rule);background:transparent;color:var(--muted);opacity:.42;cursor:not-allowed;transform:none;box-shadow:none}
+    .event-arrow:disabled:hover{border-color:var(--rule);background:transparent;color:var(--muted)}
+    .event-dots{display:flex;align-items:center;gap:8px}.event-dot{width:8px;height:8px;padding:0;border-radius:99px;background:var(--muted);opacity:.48;cursor:pointer;transition:width .25s var(--ease-out),opacity .25s,background .25s}.event-dot[aria-current="true"]{width:21px;background:var(--orange);opacity:1}
+    .events-invite{margin:74px 0 0;padding-top:22px;border-top:1px solid var(--rule);color:var(--muted);font-size:13px;text-align:center}
+    @media(max-width:900px){.events-page{width:min(100% - 48px,720px);padding-top:52px}.events-layout{grid-template-columns:1fr;gap:26px}.events-copy{max-width:620px}.events-title{font-size:clamp(65px,12vw,100px)}.events-intro{margin:18px 0 20px}.event-stage{padding-top:0}.event-track{width:min(76%,360px)}.event-card-copy{right:10px;bottom:9%;left:10px;text-align:center}.event-card h2{font-size:clamp(14px,2.8vw,21px)}.event-organizer{font-size:8px}.event-date{font-size:10px}}
+    @media(max-width:520px){.events-page{width:calc(100% - 36px);padding:40px 0 64px}.events-kicker{margin-bottom:15px;font-size:10px}.events-title{font-size:clamp(60px,16vw,82px)}.events-intro{font-size:14px;line-height:1.65}.event-track{width:min(82%,330px)}.event-card{border-radius:14px}.event-card-copy{right:7px;bottom:8px;left:7px}.event-card h2{font-size:clamp(12px,3.5vw,17px);margin-bottom:5px}.event-organizer{font-size:7px;margin-bottom:4px}.event-date{font-size:9px}.event-controls{gap:15px}.events-invite{margin-top:55px;font-size:12px}}
+    @media(prefers-reduced-motion:reduce){.event-card,.event-image,.event-arrow,.event-dot{transition:none!important;animation:none!important}.event-card:hover .event-image{transform:none}}
+    .events-copy .store-row{flex-wrap:nowrap}
+    @media(max-width:360px){.events-copy .store-badge{min-width:0;flex:1;gap:6px;padding-inline:6px}}
+    .events-download-note{margin:0 0 12px;color:var(--ink-soft);font:600 13px/1.5 var(--font-body)}
+
+    .event-open{position:absolute;inset:0;z-index:2;width:100%;border:0;background:transparent;cursor:pointer}
+    .event-open:focus-visible{outline:3px solid coral;outline-offset:-6px;border-radius:inherit}
+    html:has(.event-detail[open]){overflow:hidden}
+    .event-detail{position:fixed;inset:0;margin:auto;width:min(710px,92vw);max-height:90dvh;padding:0;border:0;border-radius:26px;background:#fffaf6;color:#19191d;box-shadow:0 32px 100px #10090566;overscroll-behavior:contain}
+    [data-theme=dark] .event-detail{background:#242326;color:#fff9f5}
+    .event-detail::backdrop{background:#110d1080;backdrop-filter:blur(9px)}
+    .detail-layout{display:grid;grid-template-columns:46% 1fr;align-items:center;padding:10px}
+    .detail-poster{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;border-radius:18px}
+    .detail-copy{padding:44px 28px 30px}
+    .detail-close{position:absolute;right:16px;top:16px;display:grid;place-items:center;width:36px;height:36px;border:1px solid #8883;border-radius:50%;background:#ffffffea;color:#242326;cursor:pointer;box-shadow:0 3px 10px #0001}
+    .detail-close:hover{background:#ffe2d1}
+    .event-detail h2{margin:10px 0 16px;font:800 clamp(30px,3vw,40px)/1.04 var(--font-display);letter-spacing:-.055em}
+    .event-detail small{display:block;font-size:12px;font-weight:700;opacity:.72}
+    .detail-time{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;background:#ff70251a;color:#ad390d;border-radius:14px;font-size:13px}
+    [data-theme=dark] .detail-time{color:#ffac80}
+    .event-detail p{margin:18px 0 0;font-size:15px;line-height:1.6;opacity:.85}
+    @media(max-width:680px){
+      .event-detail{width:min(92vw,410px)}
+      .detail-layout{grid-template-columns:1fr}
+      .detail-poster{width:auto;max-width:100%;max-height:47dvh;margin:auto}
+      .detail-copy{padding:18px 12px 14px}
+      .event-detail h2{margin:6px 0 12px}
+      .event-detail p{margin-top:12px;font-size:14px}
+    }
+    @media(prefers-reduced-motion:no-preference){
+      .event-detail[open]{animation:detail-in .22s ease-out}
+      @keyframes detail-in{from{opacity:0;transform:translateY(10px) scale(.97)}}
+    }
+  </style>
+</head>
+<body class="is-ready">
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <main id="site-main">
+    <header class="topbar">
+      <a class="brand" href="./index.html#top" aria-label="Gelsene ana sayfa"><span class="brand-symbol"><img src="./assets/gelsene-app-icon.png" alt="" /></span><span class="brand-name">gelsene</span></a>
+      <nav aria-label="Ana menü"><a href="./index.html#top">Ana Sayfa</a><a href="./etkinlikler.html" aria-current="page">Etkinlikler</a><a href="./sss.html">SSS</a><a href="./iletisim.html">İletişim</a><button class="theme-toggle" type="button" aria-label="Koyu temaya geç" aria-pressed="false" title="Koyu temaya geç"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.6 8.6 0 1 0 20.2 15.3Z" /></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3-1.42 1.42" /></svg></button></nav>
+      <div class="download-menu"><button class="top-cta" type="button" aria-expanded="false" aria-controls="download-options"><span class="signal-dot"></span> İNDİR</button><div class="download-options" id="download-options" hidden><a href="./app-store.html">App Store</a><a href="./google-play.html">Google Play</a></div></div>
+    </header>
+    <section class="events-page" aria-labelledby="events-title">
+      <div class="events-layout">
+        <div class="events-copy">
+          <p class="events-kicker">GELSENE'DE · YAKINDA NELER VAR?</p>
+          <h1 class="events-title" id="events-title">Şehirde<br />Planın <em>Hazır</em></h1>
+          <p class="events-intro">Bir oyun masasına otur, sevdiğin sanatçıyı canlı dinle ya da şehrin dışına küçük bir kaçamak yap. Sana uyan etkinliği seç, bu güzel anı birlikte yaşayacağın insanlarla tanış.</p>
+          <p class="events-download-note">Daha fazla etkinlik keşfetmek için uygulamayı indir.</p>
+          <div class="store-row" aria-label="Gelsene uygulamasını keşfet"><a class="store-badge" href="./app-store.html" aria-label="Gelsene App Store sayfasını aç"><svg class="store-icon store-icon-apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.46 12.72c.02 2.18 1.92 2.91 1.94 2.92-.02.05-.3 1.05-.99 2.09-.6.9-1.23 1.8-2.22 1.82-.97.02-1.28-.59-2.38-.59s-1.46.57-2.38.61c-.96.04-1.69-.98-2.3-1.88-1.26-1.83-2.22-5.17-.93-7.43.64-1.12 1.78-1.83 3.02-1.85.94-.02 1.82.65 2.38.65.55 0 1.59-.8 2.68-.68.45.02 1.72.18 2.53 1.37-.07.04-1.51.88-1.35 2.97ZM14.9 6.75c.5-.6.84-1.43.75-2.25-.73.03-1.61.49-2.13 1.09-.47.54-.88 1.38-.77 2.19.81.06 1.65-.42 2.15-1.03Z"/></svg><span><small>HEMEN GÖZ AT</small><b>App Store</b></span></a><a class="store-badge" href="./google-play.html" aria-label="Gelsene Google Play sayfasını aç"><svg class="store-icon store-icon-google" viewBox="0 0 24 24" aria-hidden="true"><path class="google-blue" d="M3.2 2.2 13.4 12 3.2 21.8c-.3-.4-.5-.9-.5-1.6V3.8c0-.7.2-1.2.5-1.6Z"/><path class="google-green" d="m3.2 2.2 12.3 7.1L13.4 12 3.2 2.2Z"/><path class="google-red" d="m3.2 21.8 12.3-7.1L13.4 12 3.2 21.8Z"/><path class="google-yellow" d="m15.5 9.3 4.3 2.5c1 .6 1 1.8 0 2.4l-4.3 2.5L13.4 12l2.1-2.7Z"/></svg><span><small>HEMEN GÖZ AT</small><b>Google Play</b></span></a></div>
+        </div>
+        <div class="events-stage">
+          <div class="event-track" id="event-track" aria-label="Yaklaşan etkinlikler" tabindex="0">
+            <article class="event-card" data-description="BOHO’da (Liman AVM) oyun masasına katıl. Vampir Köylü’de kimin blöf yaptığını bul, Gartic’te çizimlerinle takımına ipucu ver."><img class="event-image" src="./assets/event-oyun-gecesi.jpg" alt="Oyun gecesi etkinlik afişi" /><div class="event-card-copy"><span class="event-organizer">Yönetim Bilişim Sistemleri Topluluğu</span><h2>Oyun Gecesi</h2><p class="event-date">10 Aralık · Perşembe<br />18.00</p></div></article>
+            <article class="event-card" data-description="Sagopa Kajmer, Hayal Kahvesi sahnesinde. Sevdiğin parçaları canlı dinlemek ve kalabalıkla birlikte söylemek için arkadaşlarınla buluş."><img class="event-image" src="./assets/event-sagopa.jpg" alt="Sagopa Kajmer konser afişi" /><div class="event-card-copy"><span class="event-organizer">Hayal Kahvesi</span><h2>Sagopa Kajmer Konseri</h2><p class="event-date">9 Aralık · Çarşamba<br />21.30</p></div></article>
+            <article class="event-card" data-description="Cumartesi sabahı erkenden Sapanca’ya doğru yola çıkıyoruz. Şehirden biraz uzaklaşmak ve yeni insanlarla tanışmak istersen sen de gelsene."><img class="event-image" src="./assets/event-sapanca.jpg" alt="Sapanca gezisi afişi" /><div class="event-card-copy"><span class="event-organizer">Sosyal Etkinlik Topluluğu</span><h2>Sapanca Gezisi</h2><p class="event-date">12 Aralık · Cumartesi<br />06.00</p></div></article>
+          </div>
+          <div class="event-controls" aria-label="Etkinlik gezintisi"><button class="event-arrow" type="button" data-step="-1" aria-label="Önceki etkinlik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><div class="event-dots"><button class="event-dot" type="button" data-index="0" aria-label="Oyun Gecesi" aria-current="true"></button><button class="event-dot" type="button" data-index="1" aria-label="Sagopa Kajmer Konseri" aria-current="false"></button><button class="event-dot" type="button" data-index="2" aria-label="Sapanca Gezisi" aria-current="false"></button></div><button class="event-arrow" type="button" data-step="1" aria-label="Sonraki etkinlik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div>
+        </div>
+      </div>
+      <p class="events-invite">Şehirde hayat var. İyi ki <strong>Gelsene.</strong></p>
+    </section>
+  </main>
+  <script type="module" src="./js/theme.js"></script>
+  <dialog class="event-detail" aria-labelledby="detail-title">
+    <div class="detail-layout">
+      <button class="detail-close" type="button" aria-label="Kapat" autofocus>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <img class="detail-poster" alt="">
+      <div class="detail-copy">
+        <small></small>
+        <h2 id="detail-title"></h2>
+        <div class="detail-time">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7 3v4m10-4v4M3 11h18"/></svg>
+          <strong></strong>
+        </div>
+        <p></p>
+      </div>
+    </div>
+  </dialog>
+  <script type="module">
+    const track=document.querySelector("#event-track"),cards=[...track.querySelectorAll(".event-card")],dots=[...document.querySelectorAll(".event-dot")];let active=0,busy=false;
+    function applyStack(){cards.forEach((card,index)=>{card.classList.remove("is-leaving-next","is-leaving-prev");const depth=(index-active+cards.length)%cards.length;card.style.zIndex=String(cards.length-depth);card.style.setProperty("--card-x",depth===0?"0px":depth===1?"16px":"-16px");card.style.setProperty("--card-y",depth===0?"0px":depth===1?"13px":"26px");card.style.setProperty("--card-rotate",depth===0?"0deg":depth===1?"5deg":"-5deg");card.style.setProperty("--card-scale",String(1-depth*.055));card.inert=depth!==0;card.classList.toggle("is-active",depth===0)});dots.forEach((dot,index)=>dot.setAttribute("aria-current",String(index===active)));}
+    applyStack();
+    function select(target,step=0){if(busy||!cards.length)return;const direction=step|| (target>active?1:-1);target=(target%cards.length+cards.length)%cards.length;if(target===active)return;busy=true;const outgoing=cards[active];outgoing.classList.add(direction>0?"is-leaving-next":"is-leaving-prev");window.setTimeout(()=>{if(outgoing.contains(document.activeElement))track.focus();active=target;applyStack();busy=false},320);}
+    document.querySelectorAll(".event-arrow").forEach(button=>button.addEventListener("click",()=>select(active+Number(button.dataset.step),Number(button.dataset.step))));
+    dots.forEach(dot=>dot.addEventListener("click",()=>select(Number(dot.dataset.index))));
+    const dialog=document.querySelector(".event-detail");
+    dialog.querySelector("button").onclick=()=>dialog.close();
+    dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+    cards.forEach(card=>{
+      const title=card.querySelector("h2").textContent;
+      const trigger=document.createElement("button");
+      trigger.type="button";
+      trigger.className="event-open";
+      trigger.setAttribute("aria-label",title+" detaylarını aç");
+      trigger.setAttribute("aria-haspopup","dialog");
+      card.append(trigger);
+      trigger.onclick=()=>{
+        if(busy)return;
+        const source=card.querySelector(".event-image");
+        const poster=dialog.querySelector(".detail-poster");
+        poster.src=source.src;
+        poster.alt=source.alt;
+        dialog.querySelector("h2").textContent=title;
+        dialog.querySelector("strong").textContent=card.querySelector(".event-date").innerText.split("\n").join(" · ");
+        dialog.querySelector("p").textContent=card.dataset.description;
+        dialog.querySelector("small").textContent=card.querySelector(".event-organizer").textContent;
+        dialog.showModal();
+        dialog.scrollTop=0;
+      };
+    });
+    track.addEventListener("keydown",event=>{if(event.key==="ArrowLeft"){select(active-1,-1);event.preventDefault()}if(event.key==="ArrowRight"){select(active+1,1);event.preventDefault()}});
+    let startX=0;track.addEventListener("touchstart",event=>{startX=event.changedTouches[0].clientX},{passive:true});track.addEventListener("touchend",event=>{const delta=event.changedTouches[0].clientX-startX;if(Math.abs(delta)>45)select(active+(delta<0?1:-1),delta<0?1:-1)},{passive:true});
+  </script>
+</body>
+</html>
