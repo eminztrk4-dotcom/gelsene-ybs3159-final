@@ -1,8 +1,10 @@
 # Gelsene | CO-STAR İstem Kitapçığı
 
-YBS3159 • Bandırma Onyedi Eylül Üniversitesi
+YBS3159 · Bandırma Onyedi Eylül Üniversitesi
 
-Kayıtlı istemler ve üretim talimatları belge tarihlerine göre sıralandı. Emin Öztürk’ün kısa soruları ile yeniden düzenlenen bölümler ayrı etiketlendi. Reklam sahnelerinin tek tek çalıştırıldığı doğrulanmadı. Tarihi bilinmeyen teknik örnekler en sondadır. Diğer ekip üyelerinin arşivleri eksik olabilir.
+01–18 arasındaki kayıtlar belge tarihine göre sıralandı. Kullanım tarihi belirtilmeyen 19–68 arasındaki istemler her dosyanın kendi sırasını izler. Web ve CRM derlemeleri (48–68) konuya göre yeniden yazılmıştır. 69–72 arasındaki kayıtlar geriye dönük hazırlanmış örneklerdir.
+
+CO-STAR özetleri istemlerin bağlamını, amacını, stilini, tonunu, hedef kitlesini ve beklenen yanıt biçimini açıklar. Metinde açıkça belirtilmeyen özellikler editoryal yorumdur. Reklam sahnelerinin ayrı ayrı üretildiği doğrulanmamıştır.
 
 ## 01 • Pazar ve rakip araştırması
 
@@ -146,6 +148,22 @@ No duplicate people, face morphing, incorrect chairs, random camera teleportatio
 
 3 Kasım 2026 · Sahne 1/8 · Kayıtlı video istemi
 
+### CO-STAR özeti
+
+C / Bağlam · Bandırma’da geçen reklam filmi
+
+O / Amaç · Cumhuriyet Meydanı’nda öğrenciyle açılış yapmak
+
+S / Stil · Sinematik, gerçekçi
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Üniversite öğrencileri
+
+R / Yanıt biçimi · Sekiz saniyelik sahne
+
+### Sahne istemi
+
 OPENING
 
 Create an 8-second, 16:9 ultra-photorealistic cinematic opening scene for GELSENE. Begin with the exact uploaded photograph of Bandırma Cumhuriyet Square as the environment reference. Do not redesign the photographed location. CHARACTER
@@ -168,6 +186,22 @@ Student seen from behind, phone ready. A clean visual match to Scene 2.
 
 3 Kasım 2026 · Sahne 2/8 · Kayıtlı video istemi
 
+### CO-STAR özeti
+
+C / Bağlam · Bandırma’da geçen reklam filmi
+
+O / Amaç · Telefondaki dokunuşu dört dalgayla göstermek
+
+S / Stil · Sinematik, gerçekçi
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Üniversite öğrencileri
+
+R / Yanıt biçimi · Sekiz saniyelik sahne
+
+### Sahne istemi
+
 CONTINUITY
 
 Create an 8-second, 16:9 photorealistic continuation of Scene 1. Use the exact uploaded student reference as the FIRST FRAME. He must remain seated in the same location, wearing the same black hoodie, jeans and white sneakers. 0–2 SECONDS
@@ -187,6 +221,22 @@ A lifted perspective showing the orange streams flowing out of the square toward
 ## 09 • Turuncu akış şehre yayılıyor
 
 3 Kasım 2026 · Sahne 3/8 · Kayıtlı video istemi
+
+### CO-STAR özeti
+
+C / Bağlam · Bandırma’da geçen reklam filmi
+
+O / Amaç · Turuncu akışı Bandırma’ya yaymak
+
+S / Stil · Sinematik, gerçekçi
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Üniversite öğrencileri
+
+R / Yanıt biçimi · Sekiz saniyelik sahne
+
+### Sahne istemi
 
 OBJECTIVE
 
@@ -210,6 +260,22 @@ The exact café composition for Scene 4 with three friends and the center-foregr
 
 3 Kasım 2026 · Sahne 4/8 · Kayıtlı video istemi
 
+### CO-STAR özeti
+
+C / Bağlam · Bandırma’da geçen reklam filmi
+
+O / Amaç · Buluşmaya yeni bir kişinin katılmasını anlatmak
+
+S / Stil · Sinematik, gerçekçi
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Üniversite öğrencileri
+
+R / Yanıt biçimi · Sekiz saniyelik sahne
+
+### Sahne istemi
+
 REFERENCE
 
 Continue from the EXACT last café frame of Scene 3. Preserve the existing table, chairs, warm lighting, environment and three original friends: denim-jacket woman, white-T-shirt man and yellow-dress woman. Exactly THREE people are seated before the newcomer arrives. 0–2 SECONDS
@@ -231,6 +297,22 @@ One smiling black-hoodie student fully seated, face toward the camera, phone hel
 ## 11 • Aynı yöne, birlikte
 
 3 Kasım 2026 · Sahne 5/8 · Kayıtlı video istemi
+
+### CO-STAR özeti
+
+C / Bağlam · Bandırma’da geçen reklam filmi
+
+O / Amaç · Öğrencilerin birlikte hareketini göstermek
+
+S / Stil · Sinematik, gerçekçi
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Üniversite öğrencileri
+
+R / Yanıt biçimi · Sekiz saniyelik sahne
+
+### Sahne istemi
 
 LOCATION & PURPOSE
 
@@ -254,6 +336,22 @@ Three students together beside one yellow taxi, ready to share a journey.
 
 3 Kasım 2026 · Sahne 6/8 · Kayıtlı video istemi
 
+### CO-STAR özeti
+
+C / Bağlam · Bandırma’da geçen reklam filmi
+
+O / Amaç · Yerel fırsatları buluşmalarla ilişkilendirmek
+
+S / Stil · Sinematik, gerçekçi
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Üniversite öğrencileri
+
+R / Yanıt biçimi · Sekiz saniyelik sahne
+
+### Sahne istemi
+
 OBJECTIVE
 
 Create an 8-second premium GELSENE scene demonstrating restaurant offers and university community activities through human reactions rather than close-ups of the application. 0–2 SECONDS
@@ -275,6 +373,22 @@ Happy, authentic university community gathering; prepare the faster venue montag
 ## 13 • Şehrin her yerinde hayat var
 
 3 Kasım 2026 · Sahne 7/8 · Kayıtlı video istemi
+
+### CO-STAR özeti
+
+C / Bağlam · Bandırma’da geçen reklam filmi
+
+O / Amaç · Kentteki farklı etkinlikleri bir araya getirmek
+
+S / Stil · Sinematik, gerçekçi
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Üniversite öğrencileri
+
+R / Yanıt biçimi · Sekiz saniyelik sahne
+
+### Sahne istemi
 
 MAIN GOAL
 
@@ -303,6 +417,22 @@ Orange ribbons sweep across the final social venue, ready to fill the frame in S
 ## 14 • Şehirde hayat var. Gelsene.
 
 3 Kasım 2026 · Sahne 8/8 · Kayıtlı video istemi
+
+### CO-STAR özeti
+
+C / Bağlam · Bandırma’da geçen reklam filmi
+
+O / Amaç · Gelsene davetiyle filmi kapatmak
+
+S / Stil · Sinematik, gerçekçi
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Üniversite öğrencileri
+
+R / Yanıt biçimi · Sekiz saniyelik sahne
+
+### Sahne istemi
 
 OBJECTIVE
 
@@ -777,7 +907,1251 @@ R / Yanıt biçimi · GitHub, ZIP ve PDF için ayrı kontrol listesi ver. Kitap�
 
 Örnek çıktı veya kontrol noktası · Yerel ZIP’in yerel Git kaydıyla eşleşmesi, GitHub’daki son sürümle de eşleştiğini kanıtlamaz. Bu iki kontrolü ayrı raporla.
 
-## 19 • Mobil asistan
+## 19 • Gelsene’nin görsel kimliği
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 01 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Marka kimliği
+
+O / Amaç · Küçük boyutta tanınan bir simge seçmek
+
+S / Stil · Sade, turuncu ağırlıklı
+
+T / Ton · Sıcak
+
+A / Hedef kitle · Üniversite öğrencileri
+
+R / Yanıt biçimi · Üç logo yönü ve seçilen logonun uygulamaları
+
+### İstem metni
+
+Bandırma’da üniversite öğrencilerinin birlikte plan yapmasını kolaylaştıran Gelsene için üç özgün logo yönü geliştir. 18–25 yaşındaki bir öğrencinin ana ekranında gördüğünde arkadaşından davet almış gibi hissedeceği, sıcak ve kolay tanınan bir simge arıyorum.
+
+Bir seçenekte bir araya gelen insan figürlerini, diğerinde iki form arasında oluşan boşluğu, üçüncüsünde “g” harfini kullan. Ana renk #FF6B35 olsun. Her simgeyi önce tek renkte ve 32 piksel boyutunda dene. Ayrıntıları kaybolan tasarımı sadeleştir.
+
+Üç seçeneği aynı ölçekte yan yana göster. En iyi okunanı seç, gerekçeni açıkla ve o seçeneği uygulama ikonu, yatay logo ve koyu zemin üzerinde göster.
+
+## 20 • Uygulama mağazası için dört görsel
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 02 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Mağaza vitrini
+
+O / Amaç · Dört temel akışı tanıtmak
+
+S / Stil · Dikey ekranlar ve kısa başlıklar
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Uygulamayı inceleyenler
+
+R / Yanıt biçimi · Dört PNG ve toplu önizleme
+
+### İstem metni
+
+Gelsene’nin paylaştığım ekran görüntülerinden dört dikey mağaza görseli hazırla. Görseller sırayla yakınındaki etkinlikleri keşfetmeyi, birlikte katılacak birini bulmayı, mesajlaşmayı ve kendi etkinliğini oluşturmayı anlatsın. Her kare tek başına anlaşılabilsin.
+
+Her görsel için en fazla altı kelimelik, doğal Türkçeyle yazılmış bir başlık oluştur. Örneğin ilk karede “Bu akşam Bandırma’da ne var?” sorusunu deneyebilirsin. Başlıkları aynı hizaya yerleştir. Telefon çerçevesini ve turuncu vurguları seri boyunca tutarlı kullan. Uygulama ekranlarını yeniden çizmeden yerleştir.
+
+Dört ayrı PNG ve yan yana bir önizleme sun. Küçük önizlemede başlığın okunabildiğini ve öne çıkardığın özelliğin telefon çerçevesi altında kalmadığını kontrol et.
+
+## 21 • Ana sayfada keşif akışı
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 03 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Ders sonrası keşif
+
+O / Amaç · Yakındaki planları hızla göstermek
+
+S / Stil · Kaydırılabilir kartlar
+
+T / Ton · Samimi
+
+A / Hedef kitle · Öğrenciler
+
+R / Yanıt biçimi · İki ekran boyutunda çalışan ana sayfa
+
+### İstem metni
+
+Gelsene’yi ders çıkışında açan bir öğrencinin ilk birkaç saniyede yakınındaki bir etkinliği görmesini ve isterse doğrudan arama yapmasını istiyorum. Mevcut ana sayfayı bu senaryoya göre düzenle. Sosyalleşme ilanlarının sayfadaki yerini koru.
+
+Üstte yatay kaydırılabilir bir etkinlik kartı kullan. Afişin üzerinde etkinlik adı, tarih ve favori düğmesi için yeterli alan bırak. Kartın altında Etkinlik, Restoran ve Kampanya kısayollarını tek renk ikonlarla göster. Arama alanını kartın üstünde ve altında dene. Küçük ekranda ilk bakışta görünen içeriğe göre birini seç.
+
+Çalışan ekranı dar ve geniş iki telefon boyutunda göster. Uzun bir etkinlik adıyla, eksik afişle ve hiç etkinlik bulunmadığında görünümü kontrol et. Seçtiğin arama konumunu iki cümleyle gerekçelendir.
+
+## 22 • Etkinlikten sohbete geçiş
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 04 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · İlan ayrıntıları
+
+O / Amaç · Etkinlikten mesajlaşmaya geçişi korumak
+
+S / Stil · Tutarlı mobil gezinme
+
+T / Ton · Yönlendirici
+
+A / Hedef kitle · Katılımcılar
+
+R / Yanıt biçimi · Geri dönüşü sınanmış akışlar
+
+### İstem metni
+
+Gelsene’de kullanıcı bir ilana baktıktan sonra ana sayfada kaldığı yere dönebilsin. Etkinlik, mekân ve sosyalleşme kartlarının ayrıntılarını alttan açılan ortak bir panelde göster. Panelin yüksekliğini içeriğe göre ayarla ve kullanıcı aşağı kaydırdığında kapat.
+
+Etkinlikte tarih, konum ve kısa açıklamayı göster. “Etkinlikle ilgileniyorum” düğmesini konumun altına yerleştir. Kişisel ilanda “Mesaj gönder” ilgili kişiyle sohbeti açsın. Topluluk ilanında “Etkinliğe git” doğru etkinliğe götürsün. Uzun açıklamaları “Devamını oku” ile genişlet.
+
+Her akışı ayrı ayrı dene. Özellikle Android gezinme çubuğunun düğmeyi kapatmadığını, geri dönüşte kaydırma konumunun korunduğunu ve art arda dokununca iki panel açılmadığını doğrula.
+
+## 23 • Öğrenci kaydı ve belge yükleme
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 05 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Öğrenci kaydı
+
+O / Amaç · Belge yüklemeyi kolaylaştırmak
+
+S / Stil · Küçük ekrana uygun form
+
+T / Ton · Açık
+
+A / Hedef kitle · Yeni üyeler
+
+R / Yanıt biçimi · Klavye açıkken de kullanılabilen kayıt ekranı
+
+### İstem metni
+
+Gelsene’nin giriş ekranındaki alt kartı kullanarak öğrenci kaydını adımlara böl. “Kayıt ol” seçildiğinde aynı kart içinde ilerle. İlk adımda hesap bilgilerini, ikinci adımda öğrenci doğrulamasını göster. Belgenin neden istendiğini tek cümleyle açıkla.
+
+Belge seçme alanında düz turuncu çerçeve kullan. Seçilen dosyanın adını, değiştirme seçeneğini ve yükleme durumunu göster. Desteklenen belge türleriyle boyut sınırını mevcut servisten doğrula. Hata durumunda kullanıcıya hangi adımı tekrar etmesi gerektiğini söyle ve girdiği bilgileri koru.
+
+Küçük bir telefonda klavye açıkken ilerleme düğmesine erişilebildiğini kontrol et. Başarılı yükleme, iptal, geçersiz dosya ve bağlantı kesintisi için ekranın nasıl davrandığını göster.
+
+## 24 • Etkinlik oluşturma ve yayın yetkisi
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 06 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Buluşma ve topluluk ilanları
+
+O / Amaç · Yayın yetkilerini ayırmak
+
+S / Stil · Adım adım form
+
+T / Ton · Açıklayıcı
+
+A / Hedef kitle · Etkinlik düzenleyenler
+
+R / Yanıt biçimi · Kampüs konseri üzerinden yetki testi
+
+### İstem metni
+
+Gelsene’de hem kendi adına buluşma düzenleyen bir öğrenci hem de topluluğu adına etkinlik yayımlayan bir başkan için tek bir oluşturma akışı tasarla. Sırayla afiş ve etkinlik bilgileri, zaman ve yer, düzenleyen kişi, son önizleme adımlarını kullan. Geri dönen kullanıcının seçimlerini sakla.
+
+İlk adımda kullanıcı kendi afişini yükleyebilsin veya kütüphaneden seçim yapabilsin. Düzenleyen alanında kişisel paylaşımı herkese sun. Topluluk adına yayın seçeneğini yalnızca o topluluğun başkanına aç. Yayın sırasında sunucuda da aynı yetkiyi kontrol et.
+
+Akışı örnek bir kampüs konseriyle göster. Normal üye, yetkili başkan ve başka bir topluluğun başkanı için beklenen ve gerçekleşen sonucu tabloya yaz. Eksik sunucu desteği varsa gereken değişikliği ayrıca belirt.
+
+## 25 • Konuma göre yakın yerleri gösterme
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 07 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Yakın çevre araması
+
+O / Amaç · Mesafe filtresini haritayla eşlemek
+
+S / Stil · Ölçekli harita
+
+T / Ton · Anlaşılır
+
+A / Hedef kitle · Mekân arayanlar
+
+R / Yanıt biçimi · Sınır değerleriyle denenmiş filtre
+
+### İstem metni
+
+Gelsene’nin konum ayarlarında kullanıcı mesafe seçtiğinde hangi bölgede içerik göreceğini haritada anlayabilsin. Bandırma merkezini örnek alarak etkileşimli bir harita hazırla. Seçilen yarıçapı yarı saydam turuncu bir alanla göster.
+
+Mesafe değiştiğinde çemberi, harita ölçeğini ve listelenen mekânları aynı değer üzerinden güncelle. Örneğin 2 km seçildiğinde çember ekrana sığsın ve çevredeki sokaklar ayırt edilebilsin. Konum izni verilmezse kullanıcı elle merkez seçebilsin.
+
+Merkeze 1,9 km ve 2,1 km uzaklıkta iki test noktası oluştur. 2 km filtresinde hangisinin göründüğünü göster. Ardından mesafeyi artırıp harita ve listenin birlikte güncellendiğini doğrula.
+
+## 26 • Bandırma mekân rehberi
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 08 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Bandırma’daki işletmeler
+
+O / Amaç · Mekân verilerini derlemek
+
+S / Stil · Standart alanlar
+
+T / Ton · Nesnel
+
+A / Hedef kitle · İçerik ekibi
+
+R / Yanıt biçimi · CSV ve kontrol notu
+
+### İstem metni
+
+Gelsene’nin Keşfet ekranı için Bandırma’daki restoran, kafe ve publardan doğrulanabilir bir mekân listesi hazırla. Önce gönderdiğim işletmeleri kontrol et. Aynı isimle birden fazla şube varsa adres ve koordinat üzerinden doğru şubeyi ayır.
+
+Her işletme için ad, kategori, açık adres, harita bağlantısı, yayımlanmış işletme telefonu, doğrulama tarihi ve kaynak bilgisi ekle. Harita kaydını mümkünse işletmenin kendi sayfasıyla karşılaştır. Çelişen bilgileri işaretle. Fotoğraf için kullanım izni ve şube eşleşmesi doğrulanamıyorsa görsel alanını boş bırak.
+
+Verileri içe aktarılabilir bir CSV ve kısa bir kontrol listesi olarak teslim et. Yinelenen kayıtları birleştir. Yayına hazır işletmeleri tekrar kontrol edilmesi gerekenlerden ayır.
+
+## 27 • Kampanya taslağından mobil önizlemeye
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 09 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Kafe kampanyası
+
+O / Amaç · Yayınlamadan önce mobil görünümü denemek
+
+S / Stil · Form ve önizleme
+
+T / Ton · Pratik
+
+A / Hedef kitle · Kafe yöneticileri
+
+R / Yanıt biçimi · Kaydedilmiş örnek taslak
+
+### İstem metni
+
+Gelsene CRM’de bir kafe yöneticisinin öğrenciler için hafta içi geçerli bir kampanya oluşturacağını düşün. Mevcut formu incele ve kullanıcıyı üç adımda yönlendir. İlk adımda teklif ve görseli, ikincisinde hedef kitle ile geçerlilik koşullarını, son adımda mobil önizlemeyi göster.
+
+Örnek kampanya olarak “Hafta içi ikinci kahvede %25 indirim” teklifini kullan. İşletme şubesi, saat aralığı ve kullanım sınırı değiştiğinde karttaki metin de güncellensin. Eksik bir taslak kaydedilebilsin. Tarihler çelişiyorsa yayın öncesinde ilgili alanı işaretle.
+
+Örnek kampanyayı taslak olarak bırak. Kayıtlı taslağı yeniden açıp verilerin korunduğunu göster. Mobil kartta kullanıcıya hangi koşulların ilk bakışta göründüğünü belirt.
+
+## 28 • Haftalık aktivite haritası
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 10 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Öğrenci etkileşimleri
+
+O / Amaç · Yoğun zamanları belirlemek
+
+S / Stil · Gün ve saat matrisi
+
+T / Ton · Analitik
+
+A / Hedef kitle · CRM yöneticileri
+
+R / Yanıt biçimi · Kaynak kayıtlarla denetlenmiş harita
+
+### İstem metni
+
+Gelsene CRM’in Analitik sayfasında “Öğrenciler hangi gün ve saatlerde daha aktif?” sorusunu yanıtlayan bir ısı haritası geliştir. Önce veri modelini incele ve aktiviteyi hangi olayla ölçebildiğimizi açıkla. Aynı kullanıcının tekrarlarını nasıl saydığını belirt.
+
+Satırlarda haftanın günleri, sütunlarda Türkiye saatine göre saat aralıkları yer alsın. Yoğunluğu açık tondan koyu turuncuya uzanan bir ölçekle göster. Verisi eksik bir hücre ile ölçülen değeri sıfır olan hücre ayırt edilebilsin. Dokunulduğunda gün, saat ve değer görünsün.
+
+Bir hücrenin değerini kaynak kayıtlarla karşılaştır. En yoğun üç zaman dilimini özetle. Sentetik veri kullanılıyorsa bunu grafik üzerinde belirt ve çıkarımlarını örnek veriyle sınırla.
+
+## 29 • Destek kaydını çözüme ulaştırma
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 11 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Destek iş akışı
+
+O / Amaç · Bir talebi çözümüne kadar izlemek
+
+S / Stil · Durum geçmişi
+
+T / Ton · Net
+
+A / Hedef kitle · Destek görevlileri
+
+R / Yanıt biçimi · Atanmış ve çözülmüş örnek kayıt
+
+### İstem metni
+
+Gelsene CRM’de destek görevlisinin bir kaydı açtıktan sonra çözümü nereden gireceği belirsiz kalıyor. “Etkinliğimi yayımlayamıyorum” örneğini kullanarak kaydın oluşturulmasından kapanmasına kadar tüm akışı düzenle.
+
+Yeni kayıtta konuyu, ilgili kullanıcıyı, kategoriyi ve açıklamayı al. Detay görünümünde sorumlu kişiyi ve işlem geçmişini göster. İç not ile kullanıcıya iletilecek yanıtı açıkça ayır. “Çözüldü” seçildiğinde çözüm özetini iste ve kaydı kapatmadan önce yanıtı önizlet.
+
+Bir örnek kaydı oluştur, görevliye ata, çözüme geçir ve yeniden aç. Her adımda liste sayaçlarının ve geçmişin tutarlı olduğunu göster. Gerçek kullanıcıya bildirim göndermeden test et.
+
+## 30 • Etkileşimli telefon önizlemesi
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 12 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Yakında sayfası
+
+O / Amaç · Telefon önizlemesini etkileşimli yapmak
+
+S / Stil · Fare ve dokunma hareketleri
+
+T / Ton · Davetkâr
+
+A / Hedef kitle · Site ziyaretçileri
+
+R / Yanıt biçimi · Tarayıcılarda denenmiş önizleme
+
+### İstem metni
+
+Gelsene’nin “Yakında” sayfasında ziyaretçi uygulamayı telefon maketi üzerinden keşfedebilsin. Mevcut marka yazısını ve ekran içeriklerini koru. Ana başlıkla arka plandaki şekillerin kesişmesini önle. Mağaza rozetlerini aynı optik yükseklikte yan yana hizala.
+
+Telefon masaüstünde fareyle, mobilde yatay parmak hareketiyle dönebilsin. Dikey kaydırma sayfayı hareket ettirmeye devam etsin. Sürükleme yapamayanlar için önceki ve sonraki ekran düğmeleri ekle. Hareket azaltma tercihi açıksa otomatik dönüşü durdur.
+
+Chrome ve Safari’de telefonun kesilmesi, görsellerin bulanıklaşması ve sayfanın yana taşması sorunlarını kontrol et. Test ettiğin tarayıcı ve ekran genişliklerini sonuçlarıyla yaz. Erişemediğin cihazları ayrıca belirt.
+
+## 31 • Mobil uygulama ve sunucu arasında veri akışı
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 13 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Favori işlemleri
+
+O / Amaç · İstemci ile sunucu davranışını eşlemek
+
+S / Stil · Senaryo temelli
+
+T / Ton · Teknik
+
+A / Hedef kitle · Mobil ve sunucu ekipleri
+
+R / Yanıt biçimi · Ayrı görev listeleri ve kontrol adımları
+
+### İstem metni
+
+Gelsene’de bir etkinliği favoriye ekleme işlemini mobil ekrandan veritabanına kadar takip et. Önce mobil ve sunucu projelerindeki README ve AGENTS dosyalarını oku. Mevcut koddan ilgili ekranı, istek fonksiyonunu, API yolunu ve kayıt modelini bul.
+
+Kullanıcı kalbe dokunduğunda, isteğin başarısız olduğu durumda ve uygulama tekrar açıldığında neler olduğunu sırayla göster. Ana sayfa ile Profil › Favorilerim listesinin aynı durumu yansıtıp yansıtmadığını kontrol et. Belgelerle kod çelişiyorsa dosya yollarını ver.
+
+Mobil ekip ve sunucu ekibi için ayrı görevler çıkar. Örnek istek, yanıt, hata durumu ve ortak kabul testini tek sayfalık bir teknik notta birleştir. Bu aşamada kodu değiştirme.
+
+## 32 • Görsellerle kullanıcı akışı incelemesi
+
+Gelsene-Prompt-Seckisi.txt · Kaynak sırası 14 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · İlk kullanım
+
+O / Amaç · Akıştaki engelleri belgelemek
+
+S / Stil · Ekran görüntüleriyle destekli
+
+T / Ton · Yapıcı
+
+A / Hedef kitle · Ürün ekibi
+
+R / Yanıt biçimi · Kısa PDF raporu
+
+### İstem metni
+
+Gelsene’yi ilk defa kullanan bir öğrenci gibi incele. Bir etkinlik bul, favorilerine ekle, Profil üzerinden tekrar aç ve ilgili kişiyle sohbet başlat. Ardından kendi etkinliğini oluşturmayı dene. Ana sayfa, Arama, Etkinlik Ekle, Mesajlar ve Profil ekranlarının her birini bu yolculuk içinde değerlendir.
+
+Takıldığın her noktada gerçek ekran görüntüsünü al ve sorunlu alanı işaretle. Kullanıcının yapmak istediği işi, karşılaştığı sonucu ve önerdiğin düzeltmeyi yan yana ver. Akışı durduran hataları önce, görsel tutarsızlıkları sonra sırala.
+
+Sonucu kısa bir PDF olarak hazırla. İlk sayfada en önemli üç düzeltmeye, devamında görsel kanıtlara ve her düzeltmenin nasıl yeniden test edileceğine yer ver. Çalıştıramadığın adımları açıkça işaretle.
+
+## 33 • Asistan ekranını yenileme
+
+promptlar.pdf · Kaynak sırası 01 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Mobil asistan
+
+O / Amaç · Sohbet davranışını koruyarak ekranı yenilemek
+
+S / Stil · Markayla uyumlu
+
+T / Ton · Doğal Türkçe
+
+A / Hedef kitle · Mobil kullanıcılar
+
+R / Yanıt biçimi · Güncellenmiş asistan ekranı
+
+### İstem metni
+
+Gelsene uygulamasının Asistan bölümünü mevcut marka diliyle uyumlu ve modern hale getir. Mevcut sohbet akışını, mekân önerisini ve navigasyonu koru. Ekran metinlerini Türkçe tut. Yalnızca frontend/ içindeki ilgili dosyalarda çalış. Önce README.md, frontend/AGENTS.md, UI UX Pro Max rehberi ve frontend/BRAND_KIT.md dosyalarını oku.
+
+## 34 • Mekân öneri ekranı
+
+promptlar.pdf · Kaynak sırası 02 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Mekân keşfi
+
+O / Amaç · Tercihlere uyan yerleri filtrelemek
+
+S / Stil · İki sütunlu seçim paneli
+
+T / Ton · Yardımcı
+
+A / Hedef kitle · Mekân arayanlar
+
+R / Yanıt biçimi · Çoklu seçim ve boş sonuç açıklaması
+
+### İstem metni
+
+Asistan’daki “Mekân Öner” seçeneğine basınca ekranın ortasında kompakt bir tercih paneli açılsın. Panelde iki sütunlu sekiz seçenek olsun: Pilav, Pub, Balık, Burger, Eğlence, Gece, Müzik ve Tatlı. Seçenekler çoklu seçilebilsin. Her tercihi mevcut mekân verileriyle eşleştir; yalnızca seçilen ölçütlere uyan kayıtlı mekânları aç. Eşleşme yoksa alakasız bir yer göstermek yerine kısa bir bilgi ver. Panel Gelsene’nin turuncu ve açık renkli tasarım diliyle uyumlu olsun.
+
+## 35 • Asistan üst kartı
+
+promptlar.pdf · Kaynak sırası 03 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Asistanın tanıtım alanı
+
+O / Amaç · İşlevi kısa bir açıklamayla göstermek
+
+S / Stil · Sade kart
+
+T / Ton · Sıcak
+
+A / Hedef kitle · Öğrenciler
+
+R / Yanıt biçimi · Yenilenmiş üst kart
+
+### İstem metni
+
+Asistan ekranının üst kartını sade ve uygulama odaklı tasarla. Yapay zekâ ürünü reklamı gibi görünmesin. Kısa bir açıklama, yumuşak şeftali arka plan ve az sayıda dekoratif detay kullan. İkonları gereksiz yere çoğaltma; mevcut ikon paketlerini kullan.
+
+## 36 • Sohbet ve popüler sorular
+
+promptlar.pdf · Kaynak sırası 04 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Hızlı sorular
+
+O / Amaç · Seçilen yanıtı görünür tutmak
+
+S / Stil · Açılıp kapanan yanıtlar
+
+T / Ton · Samimi
+
+A / Hedef kitle · Asistan kullanıcıları
+
+R / Yanıt biçimi · Dört sorulu etkileşimli alan
+
+### İstem metni
+
+Asistan ekranında dört popüler soru göster. Bir soruya basınca soru kartları görünür kalmaya devam etsin ve yalnızca seçilen sorunun kısa, mantıklı cevabı sohbet alanında görünsün. Başka bir soru seçilince önceki cevap yenilensin. Seçili soru görsel olarak belli olsun; seçili soruya tekrar basınca cevap ve seçim temizlenerek başlangıç görünümüne dönsün. Hızlı sorular giriş gerektirmeden çalışsın.
+
+## 37 • Sohbet sekmeleri
+
+promptlar.pdf · Kaynak sırası 05 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Mesajlaşma
+
+O / Amaç · Etkin sekmeyi ayırt etmek
+
+S / Stil · Kapsül düğmeler
+
+T / Ton · Yalın
+
+A / Hedef kitle · Sohbet kullanıcıları
+
+R / Yanıt biçimi · İki durumlu sekme çubuğu
+
+### İstem metni
+
+“Sohbetler” ve “Asistan” sekmelerini küçük, kapsül biçimli düğmeler olarak düzenle. Seçili sekmeyi uygulamanın turuncu tonuyla vurgula. Dokunma geri bildirimi, erişilebilir etiketler ve mevcut sekme davranışı korunsun.
+
+## 38 • Proje değişikliklerini GitHub’a gönderme
+
+promptlar.pdf · Kaynak sırası 06 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Asistan değişiklikleri
+
+O / Amaç · İlgili dosyaları incelemeye sunmak
+
+S / Stil · Depo kurallarına uygun
+
+T / Ton · Teknik
+
+A / Hedef kitle · Geliştirme ekibi
+
+R / Yanıt biçimi · Gönderim durumu ve PR bağlantısı
+
+### İstem metni
+
+Asistan bölümü için yaptığım değişiklikleri gözden geçir, yalnızca ilgili frontend dosyalarını commit et ve GitHub’a gönder. Repo talimatındaki Git akışına uy; değişiklikleri maine doğrudan pushlamak yerine görev dalına gönderip main için PR hazırla. Başarılı push ve PR bağlantısını bildir.
+
+## 39 • Konum tercihleri
+
+promptlar.pdf · Kaynak sırası 07 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Konum ayarları
+
+O / Amaç · Değişen tercihleri açıkça göstermek
+
+S / Stil · Seçilebilir kartlar
+
+T / Ton · Yönlendirici
+
+A / Hedef kitle · Mobil kullanıcılar
+
+R / Yanıt biçimi · Mevcut veriyle çalışan ayarlar
+
+### İstem metni
+
+Konum Tercihleri sayfasındaki şehir, keşif bölgesi ve mesafe seçimlerini düzenle. Kartların seçili durumlarını belirginleştir ve mesafe seçeneklerine basıldığında ilgili alanın güncellenmesini sağla. Var olan konum verilerini ve kaydetme davranışını koru; yeni API veya veri alanı ekleme.
+
+## 40 • Profil ana sayfası
+
+promptlar.pdf · Kaynak sırası 08 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Profil ekranı
+
+O / Amaç · Dokunma davranışını tutarlı kılmak
+
+S / Stil · Markaya uygun mobil arayüz
+
+T / Ton · Yalın
+
+A / Hedef kitle · Üyeler
+
+R / Yanıt biçimi · Güncellenmiş profil sayfası
+
+### İstem metni
+
+Gelsene uygulamasının Profil ana sayfasını mevcut marka diliyle uyumlu, modern ve tutarlı hale getir. Profil bilgilerini, fotoğrafı ve mevcut navigasyonu koru. Kartların ve ayar satırlarının dokunma geri bildirimi ana sayfadaki gibi hızlı ve tutarlı olsun. Kaydırırken yanlışlıkla düğme tetiklenmesin. Önce README.md, frontend/AGENTS.md, UI UX Pro Max rehberi ve frontend/BRAND_KIT.md dosyalarını oku. Yalnızca frontend/ altında çalış.
+
+## 41 • Etkinlikler sayfası
+
+promptlar.pdf · Kaynak sırası 09 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Topluluk etkinlikleri
+
+O / Amaç · Katılım göstergelerini tutarlı sunmak
+
+S / Stil · Kartlar ve grafik
+
+T / Ton · Analitik
+
+A / Hedef kitle · Topluluk yöneticileri
+
+R / Yanıt biçimi · Etkileşimli etkinlik listesi
+
+### İstem metni
+
+GELSENE CRM’de topluluk sahibi hesabı için Topluluk Yönetimi > Etkinlikler sayfasını mevcut CRM tasarımına uygun biçimde geliştir. Türkçe metinleri, Barlow Condensed başlıkları, Inter gövde yazısını ve mevcut renk sistemini koru.
+
+Sayfada toplam etkinlik, yaklaşan etkinlik, katılım bildirimi ve katılım oranı KPI kartları olsun. Kartların mevcut verilerini değiştirme; yalnızca verilen tasarım örneğine benzet. Her kartta konuyla uyumlu ikon ve kısa açıklama kullan.
+
+Etkinlik listesindeki her kayıt tıklanınca performans detayları açılabilsin. Detaylarda görüntülenme, katılım bildirimi, doğrulanmış katılım, katılım dönüşüm oranı ve ilgili işlemler yer alsın. Kartlarda düzenleme ve durum bilgisi sağ tarafta, performans ayrıntısı sağ alt köşede bulunsun.
+
+Grafik ve KPI verileri birbiriyle tutarlı olsun. Katılım bildirimi sayısı doğrulanmış katılımdan düşük olmasın. Bir etkinlikte bildirim ve katılım aynı, bazılarında bildirim 2–5 kişi fazla olabilir. Grafik etkileşimli olsun; sütun veya etkinlik seçilince ilgili ayrıntı açılsın.
+
+## 42 • Takipçiler sayfası
+
+promptlar.pdf · Kaynak sırası 10 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Takipçi hareketleri
+
+O / Amaç · Büyümeyi ve kayıpları izlemek
+
+S / Stil · Zaman serisi ve liste
+
+T / Ton · Nesnel
+
+A / Hedef kitle · Topluluk yöneticileri
+
+R / Yanıt biçimi · Filtrelenebilir takipçi sayfası
+
+### İstem metni
+
+GELSENE CRM’de topluluk sahibi hesabı için Topluluk Yönetimi > Takipçiler sayfasını oluştur veya mevcut sayfayı geliştir. CRM’in mevcut açık tema, turuncu vurgu rengi, yazı tipleri ve kart sistemini koru.
+
+KPI kartlarında toplam takipçi, yeni takipçi, kaybedilen takipçi ve net takipçi artışı göster. Tüm değerleri aynı takipçi verisinden hesapla; örneğin net artış = yeni takipçi − kaybedilen takipçi. Kartlara farklı ve uygun ikonlar ile kısa açıklamalar ekle.
+
+Takipçi büyümesini gösteren çizgi grafik ekle. Günlük, haftalık ve aylık filtreleri grafiğin zaman aralığını değiştirsin. Etkinlik ilgi alanlarını yatay çubuklarla, takipçi segmentlerini halka grafikle göster. Grafik değerleri ve segment toplamı toplam takipçi sayısıyla tutarlı olsun. Takipçi listesi açılır kapanır olsun. Satırdaki bir takipçiye tıklanınca ad, takip tarihi, segment, etkinlik etkileşimi, ilgi alanları ve son etkileşimlerini gösteren kısa detay ekranı açılsın. Örnek veri kullanıyorsan bunu temsilî veri olarak belirt.
+
+## 43 • Takipçi detay penceresi
+
+promptlar.pdf · Kaynak sırası 11 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Takipçi geçmişi
+
+O / Amaç · Bireysel etkileşimleri açıklamak
+
+S / Stil · Ayrıntı penceresi
+
+T / Ton · Açıklayıcı
+
+A / Hedef kitle · Topluluk yöneticileri
+
+R / Yanıt biçimi · Etkinlik bilgileri ve boş durum mesajı
+
+### İstem metni
+
+Takipçi satırına basıldığında modern, CRM tasarımına uygun bir detay penceresi aç. Beyaz arka plan, uygulamanın turuncu vurgu rengi ve mevcut yazı tiplerini kullan.
+
+Üstte takipçi kimliği, takipçi adı ve segmenti yer alsın. Ardından takip tarihi, etkinlik katılımı, favorilere ekleme/ilgi ve görüntülenme sayılarını göster. İlgi alanlarını etiketler şeklinde, son etkinlik etkileşimlerini tarihleriyle birlikte listele.
+
+Bilgiler kısa ve taranabilir olsun. Kapatma ve geri davranışı anlaşılır, klavye ile kullanılabilir olsun. Boş veri varsa boş alan veya anlamsız sıfırlar yerine “Henüz etkileşim yok” gibi açıklayıcı metin göster.
+
+## 44 • Takvim sayfası
+
+promptlar.pdf · Kaynak sırası 12 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Etkinlik planlama
+
+O / Amaç · Tarihleri ve işlemleri birleştirmek
+
+S / Stil · Renk kodlu takvim
+
+T / Ton · Düzenli
+
+A / Hedef kitle · Topluluk yöneticileri
+
+R / Yanıt biçimi · Dar ekrana uyarlanan takvim
+
+### İstem metni
+
+GELSENE CRM’de takipçiler sayfasının altına Takvim sayfası ekle. Mevcut CRM tasarımını, Türkçe metinleri ve renk sistemini koru.
+
+Aylık, haftalık ve liste görünümleri ile aylar arasında gezinme ve “Bugün” düğmesi bulunsun. Bugünün tarihi takvim üzerinde belirgin biçimde işaretlensin. Takvimde yaklaşan etkinlikler, tamamlanan etkinlikler, iptal edilen etkinlikler ve planlanmış duyurular farklı renklerle gösterilsin.
+
+Boş bir güne basınca küçük bir menü açılarak “Etkinlik oluştur” veya “Duyuru planla” seçenekleri sunulsun. Var olan bir etkinliğe basınca tarih, saat, konum, katılım bildirimi ve düzenleme, hatırlatma planlama, etkinlik detaylarını inceleme, iptal etme işlemleri gösterilsin.
+
+Dar ekranlarda yatay taşma olmasın; takvim liste görünümüne geçebilsin.
+
+## 45 • Duyurular sayfası
+
+promptlar.pdf · Kaynak sırası 13 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Topluluk iletişimi
+
+O / Amaç · Duyuruları hazırlamak ve izlemek
+
+S / Stil · Sekmeler ve önizleme
+
+T / Ton · Bilgilendirici
+
+A / Hedef kitle · Topluluk yöneticileri
+
+R / Yanıt biçimi · Gerçek bildirim göndermeyen demo
+
+### İstem metni
+
+GELSENE CRM’de topluluk sahibi hesabına Duyurular sayfası ekle veya mevcut sayfayı geliştir. CRM’in mevcut tasarım sistemini kullan.
+
+Gönderilen duyuru, ulaşılan takipçi, açılma oranı ve tıklanma oranı KPI’larını göster. Duyuruları gönderilen, planlanan ve taslak sekmelerinde listele; başlıkla arama yapılabilsin. Her kayıtta tarih, durum, açılma ve tıklanma oranı görünsün.
+
+“Yeni duyuru” düğmesi form açsın. Duyuru türleri: yeni etkinlik, hatırlatma, güncelleme, iptal bildirimi ve genel duyuru. İlgili etkinlik, başlık, içerik, hedef kitle ve hemen gönder/planla seçenekleri olsun. Form yanında mobil bildirim önizlemesi göster.
+
+Demo duyurularla grafik ve KPI değerleri tutarlı olsun. Gönderim, açılma ve tıklama sayıları mantıklı sırada olsun; örnek verilerin temsilî olduğu açıkça yazılsın. Gerçek dış bildirim gönderilmesin.
+
+## 46 • Destek talepleri
+
+promptlar.pdf · Kaynak sırası 14 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · Hizmet masası
+
+O / Amaç · Talepleri izlemek ve yanıtlamak
+
+S / Stil · Erişilebilir ayrıntı penceresi
+
+T / Ton · Profesyonel
+
+A / Hedef kitle · Destek görevlileri
+
+R / Yanıt biçimi · Tutarlı göstergeler ve işlem geçmişi
+
+### İstem metni
+
+GELSENE CRM’de Hizmet masası sayfasındaki sentetik destek talebi sayısını 50 yap. KPI’lar, kategori grafiği ve tablo toplamı aynı 50 kayda göre hesaplansın.
+
+İlk 20 satırda kısa, kategoriye uygun talep açıklamaları ve anlamlı konu başlıkları bulunsun. Her satırdaki Aç düğmesi etkileşimli bir detay ekranı açsın. Detayda kullanıcı, takip numarası, kategori, açılış tarihi, öncelik ve durum gösterilsin.
+
+Detay ekranında “Talep” ve “İşlem Geçmişi” sekmeleri çalışsın. Yönetici durum değiştirebilsin, kısa yanıt yazıp kaydedebilsin ve değişiklik geçmişini görebilsin. Servis bağlantısı yoksa detay içeriği yine görüntülensin; demo değişikliklerinin yalnızca açık oturumda kaldığı açıkça belirt. Harici kullanıcıya mesaj gönderme.
+
+Modal klavye ile kullanılabilir, dar ekranlarda dikey düzene geçebilir ve odak göstergelerini korusun.
+
+## 47 • CRM ekranı için genel uygulama promptu
+
+promptlar.pdf · Kaynak sırası 15 · Tarih belirtilmemiş
+
+### CO-STAR özeti
+
+C / Bağlam · CRM geliştirme
+
+O / Amaç · Etkileşim ve veri tutarlılığını sınamak
+
+S / Stil · Mevcut bileşenlerle uyumlu
+
+T / Ton · Teknik
+
+A / Hedef kitle · CRM geliştirme ekibi
+
+R / Yanıt biçimi · Test edilmiş arayüz ve kontrol sonuçları
+
+### İstem metni
+
+Önce ilgili bileşeni, veri kaynağını ve mevcut stilleri incele. Yeni tasarımı projeye ayrı bir görsel dil olarak ekleme; var olan GELSENE CRM bileşenleri, renkleri, Barlow Condensed başlıkları ve Inter gövde yazısıyla uyumlu tut.
+
+İstenen özellikleri gerçek etkileşimle uygula: düğmeler, filtreler, sekmeler ve grafikler yalnızca görünüşte kalmasın. KPI’lar, grafikler ve tablolar aynı veri kaynağından beslensin. Örnek veri kullanılıyorsa tutarlı ve temsilî olsun.
+
+Erişilebilirlik, görünür klavye odağı, dar ekran düzeni, boş durumlar ve uzun Türkçe metinleri kontrol et. Değişiklikten sonra npm run build çalıştır ve sonucu bildir.
+
+## 48 • Güncel sürümü yerelde çalıştırma
+
+GELSENE_WEB_PROMPTLARI.md · Kaynak sırası 01 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Web deposu
+
+O / Amaç · Yerel çalışmayı koruyarak güncel sürümü açmak
+
+S / Stil · Adım adım karşılaştırma
+
+T / Ton · Dikkatli
+
+A / Hedef kitle · Web ekibi
+
+R / Yanıt biçimi · Çalışan site ve referans ekranıyla karşılaştırma
+
+### İstem metni
+
+Gelsene tanıtım sitesinin [GitHub deposundaki](https://github.com/hemreogz/gelsene-launch) güncel sürümünü bilgisayarımda çalıştır. Önce mevcut klasörü ve kaydedilmemiş değişiklikleri kontrol et. Ekip arkadaşlarımın son güncellemelerini yerel çalışmalarımı koruyarak al. Projenin çalıştırma yönergelerini incele ve siteyi kendi yerel sunucusu üzerinden aç.
+
+Tarayıcıda açılan sayfayı paylaştığım referans ekran görüntüsüyle karşılaştır. Özellikle ilk ekrandaki başlığı, logoyu ve telefon önizlemesini kontrol et. Sayfa açılmıyorsa sunucunun dinlediği portu, sunulan klasörü ve yüklenemeyen dosyaları incele. Sorunu giderdikten sonra sayfayı yenileyerek doğrula ve tıklayıp açabileceğim yerel bağlantıyı paylaş.
+
+## 49 • Tasarım kararlarını ekip için belgeleme
+
+GELSENE_WEB_PROMPTLARI.md · Kaynak sırası 02 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Web tasarım kararları
+
+O / Amaç · Arayüz tercihlerini kullanıcı ihtiyaçlarıyla açıklamak
+
+S / Stil · Örnekli tasarım rehberi
+
+T / Ton · Açıklayıcı
+
+A / Hedef kitle · Tasarım ve geliştirme ekibi
+
+R / Yanıt biçimi · Türkçe Markdown belgesi
+
+### İstem metni
+
+Bir ürün tasarımcısı gözüyle Gelsene proje dokümanını ve mevcut web arayüzünü birlikte incele. Bandırma’da okuyan ve “Bugün şehirde ne yapabilirim, kiminle gidebilirim?” diye düşünen bir öğrencinin siteye ilk kez geldiğini varsay. Sayfanın bu öğrenciye Gelsene’nin ne sunduğunu hangi sırayla anlattığını açıkla.
+
+Bulgularını ekip arkadaşlarımın ve Codex’in yeni bir bölüm tasarlarken başvurabileceği Türkçe bir Markdown rehberine dönüştür. Renk, tipografi, boşluk, telefon önizlemesi ve buton yerleşimiyle ilgili kararları siteden örneklerle gerekçelendir. Her örnekte tasarımın hangi kullanıcı ihtiyacına karşılık geldiğini belirt.
+
+“Çok yakında” ifadesi gibi lansmana özgü içerikleri ayrı bir bölümde ele al. Uygulama yayımlandığında hangi metinlerin ve bağlantıların değişeceğini, marka tutarlılığı için hangi görsel özelliklerin korunacağını göster.
+
+## 50 • Türkçe mağaza önizlemesi ve logo düzeni
+
+GELSENE_WEB_PROMPTLARI.md · Kaynak sırası 03 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Mağaza vitrini
+
+O / Amaç · Logo ve Türkçe içeriği önizlemeye yerleştirmek
+
+S / Stil · Referansa uygun sayfa
+
+T / Ton · Yalın
+
+A / Hedef kitle · Uygulamayı inceleyenler
+
+R / Yanıt biçimi · Bağımsız HTML önizlemesi
+
+### İstem metni
+
+Paylaştığım App Store ekran görüntüsünü referans alarak Gelsene için bağımsız bir HTML tanıtım sayfası oluştur. Ziyaretçi ana sitedeki App Store butonuna tıkladığında bu sayfaya ulaşabilsin. Uygulama adı, simgesi, kısa açıklaması ve ekran görüntüleri ilk bakışta ayırt edilsin. Başlıklar, butonlar ve açıklamalar doğal Türkçeyle yazılsın.
+
+Uygulama simgesi için proje klasöründeki özgün Gelsene logosunu kullan. Logonun çevresinde kalan beyaz boşluğu gider, oranını koru ve simge alanına tam oturt. Mobil ve masaüstü görünümlerinde hem logoyu hem de yönlendirmeyi kontrol et. Sayfanın bir mağaza önizlemesi olduğunu belirt ve doğrulanmamış puan, yorum veya indirme bilgisi ekleme.
+
+## 51 • Telefon içindeki uygulama ekranlarını yenileme
+
+GELSENE_WEB_PROMPTLARI.md · Kaynak sırası 04 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Ana sayfadaki telefon
+
+O / Amaç · Güncel mobil ekranları oranlarını koruyarak yerleştirmek
+
+S / Stil · Cihaz çerçevesine uyumlu
+
+T / Ton · Net
+
+A / Hedef kitle · Site ziyaretçileri
+
+R / Yanıt biçimi · Güncellenmiş etkileşimli telefon
+
+### İstem metni
+
+Gelsene ana sayfasındaki etkileşimli telefonu, paylaştığım güncel uygulama görüntüleriyle yenile. Önce mevcut tanıtım adımlarını ve her adımın yanındaki açıklamayı incele. Ardından her görseli anlattığı özellikle eşleştir. Ziyaretçi yeni bir adıma geçtiğinde telefonda gördüğü ekran, o anda okuduğu metni tamamlasın.
+
+Görselleri cihazın ekran sınırlarına yerleştirirken en boy oranını koru. Üst başlıkların ve alt gezinme çubuğunun kesilmediğini kontrol et. Telefonun dönüş hareketini ve ekranlar arası geçişleri koru. Sonuçta hangi tanıtım adımında hangi görseli kullandığını kısa bir tabloyla göster.
+
+## 52 • App Store ve Google Play galerilerini sıralama
+
+GELSENE_WEB_PROMPTLARI.md · Kaynak sırası 05 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · İki mağazanın galerileri
+
+O / Amaç · Görselleri aynı anlatım sırasına dizmek
+
+S / Stil · Mağazaya özgü yerleşim
+
+T / Ton · Tutarlı
+
+A / Hedef kitle · Uygulamayı inceleyenler
+
+R / Yanıt biçimi · Sıralanmış iki önizleme galerisi
+
+### İstem metni
+
+Gelsene sitesindeki App Store ve Google Play önizlemelerinin galerilerini gönderdiğim yeni tanıtım görselleriyle güncelle. Görselleri dosya adlarına göre sıralamadan önce her birinin kullanıcıya hangi özelliği anlattığını belirle. İlk görsel uygulamanın temel faydasını aktarsın. Sonraki görseller, kullanıcının şehirde bir etkinlik keşfetmesinden katılım kararı vermesine kadar izleyebileceği akışı desteklesin.
+
+İki galeride de aynı anlatım sırasını koru ve görselleri her mağazanın sayfa düzenine uygun ölçekte göster. İlk görselin dar ekranda okunabildiğini, galerinin sonuna kadar kaydırılabildiğini ve eski görsellerin arada kalmadığını kontrol et. Seçtiğin sıralamayı kısa bir gerekçeyle açıkla.
+
+## 53 • GitHub ve Vercel arasındaki yayın sorununu çözme
+
+GELSENE_WEB_PROMPTLARI.md · Kaynak sırası 06 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Vercel dağıtımı
+
+O / Amaç · Son değişikliklerin neden görünmediğini bulmak
+
+S / Stil · Kanıta dayalı inceleme
+
+T / Ton · Teknik
+
+A / Hedef kitle · Web ekibi
+
+R / Yanıt biçimi · Sorunun nedeni, düzeltme ve kontrol adımları
+
+### İstem metni
+
+Gelsene ekibinde bir arkadaşımın GitHub’a gönderdiği değişiklikler Vercel’de görünmüyor ve paylaşılan dağıtım bağlantısı 404 hatası veriyor. Ekteki hata ekranlarını, deponun güncel durumunu ve erişebildiğin Vercel kayıtlarını birlikte incele. Önce GitHub’daki son commit ile canlı sürümün hangi commit’ten yayımlandığını karşılaştır.
+
+Doğru proje ve ekip hesabının seçildiğini, üretim dalını, dağıtımın tetiklenip tetiklenmediğini ve çıktı klasörünü sırayla kontrol et. Bağlantıyı açan kişinin erişim sorunu yaşamasıyla sitenin ziyaretçilere kapalı olması ihtimallerini ayrı ayrı test et.
+
+Kanıtların işaret ettiği sorunu en küçük gerekli değişiklikle gider. Ekipteki bir sonraki güncellemede aynı hatanın tekrarlanmadığını nasıl sınayabileceğimizi açıkla. Sonuçta doğruladığın nedeni, uyguladığın düzeltmeyi ve erişim gerektiren açık noktaları ayrı ayrı belirt.
+
+## 54 • Güncellemeleri GitHub’a gönderme ve yayını doğrulama
+
+GELSENE_WEB_PROMPTLARI.md · Kaynak sırası 07 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Web yayını
+
+O / Amaç · Test edilen sürümün yayımlandığını doğrulamak
+
+S / Stil · Aşamalı kontrol
+
+T / Ton · Kesin
+
+A / Hedef kitle · Proje ekibi
+
+R / Yanıt biçimi · GitHub ve Vercel için ayrı sonuçlar
+
+### İstem metni
+
+Bugün Gelsene tanıtım sitesinde yaptığımız değişiklikleri gözden geçir ve GitHub’a gönderime hazırla. Dosya farklarını inceleyerek telefon ekranları, mağaza galerileri ve ilgili kod değişikliklerini belirle. Kişisel ayarları, gizli bilgileri ve çalışmayla ilgisiz dosyaları gönderimin dışında tut.
+
+Gönderimden önce ana sayfayı, telefon geçişlerini ve iki mağaza bağlantısını yerelde test et. Kontroller başarılıysa değişiklikleri anlaşılır bir commit mesajıyla ilgili dala gönder. Uzak depodaki commit kimliğini doğrula. Vercel’de aynı sürümün yayımlanıp yayımlanmadığını ayrıca kontrol et ve iki sonucu ayrı ayrı bildir.
+
+## 55 • README için güvenli demo rehberi hazırlama
+
+GELSENE_WEB_PROMPTLARI.md · Kaynak sırası 08 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Web demosu
+
+O / Amaç · Formun veri akışını güvenle sınamak
+
+S / Stil · Uygulamalı rehber
+
+T / Ton · Açık
+
+A / Hedef kitle · Projeyi ilk kez deneyenler
+
+R / Yanıt biçimi · README için doğrulanmış test adımları
+
+### İstem metni
+
+Gelsene web sitesinin mevcut kodunu ve yapılandırmasını inceleyerek projeyi ilk kez deneyecek biri için Türkçe bir demo rehberi hazırla. Doğrulayabildiğin canlı bağlantıyı, yerel çalıştırma komutunu ve tarayıcıda açılacak adresi yaz. Ziyaretçinin deneyebileceği özellikleri, izleyeceği adımları ve her adımda görmesi gereken sonucu belirt.
+
+İletişim formundan CRM’e uzanan veri akışını kod üzerinden takip et. Tamamen kurgusal bilgilerle doldurulmuş bir örnek form ver. Formun başarı mesajı ile kaydın CRM’e ulaştığının nasıl doğrulanacağını ayrı ayrı açıkla. Yerel ortamla canlı ortam arasındaki farkları, eksik özellikleri ve test edemediğin noktaları belirt.
+
+Gerçek kullanıcı bilgilerini, şifreleri veya API anahtarlarını paylaşma. Dosyalarda değişiklik yapmadan, doğrudan README’ye kopyalanabilecek tek bir Markdown bölümü döndür.
+
+## 56 • Projeyi güncelleme ve yerel ortamda çalıştırma
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 01 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · CRM deposu
+
+O / Amaç · Yerel değişiklikleri koruyarak paneli başlatmak
+
+S / Stil · Sıralı işlemler
+
+T / Ton · Dikkatli
+
+A / Hedef kitle · CRM geliştiricileri
+
+R / Yanıt biçimi · Tarayıcıda açılan güncel panel
+
+### İstem metni
+
+GELSENE CRM üzerinde ekip olarak çalışıyoruz. GitHub’daki son değişiklikleri bilgisayarımdaki çalışma alanına alıp uygulamayı tarayıcıda kullanıma hazır hâle getir. Önce etkin dalı, takip ettiği uzak dalı ve henüz kaydedilmemiş yerel değişiklikleri kontrol et. Belirli bir ekip dalı istediysem o dalı kullan. Yerel çalışmaların üzerine yazmadan güncelle.
+
+Kurulum ve başlatma komutlarını projenin kendi dosyalarından doğrula. Uygulama açılmıyorsa sunucu çıktısını, kullanılan portu ve veritabanı bağlantısını incele. Giriş ekranına ulaştıktan sonra demo hesabıyla panele erişilebildiğini kontrol et. Sonuçta çalıştırdığın dalı, son commit’i ve tarayıcıda açabileceğim adresi paylaş. Parolayı çıktıya eklemeden demo giriş bilgilerinin nereden alınacağını belirt.
+
+## 57 • Genel Bakış üzerinden ortak tasarım dilini kurma
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 02 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Genel Bakış
+
+O / Amaç · Panel genelinde görsel tutarlılık sağlamak
+
+S / Stil · Ortak tipografi ve renkler
+
+T / Ton · Yalın
+
+A / Hedef kitle · Operasyon yöneticileri
+
+R / Yanıt biçimi · Diğer ekranlara örnek olacak panel
+
+### İstem metni
+
+GELSENE CRM’i gün içinde sık kullanan bir operasyon yöneticisini düşün. Paneli açtığında temel göstergeleri hızla okuyabilmeli ve hangi işlemi nereden başlatacağını anlayabilmeli. Önce README’yi, proje içindeki tasarım yönergelerini ve mevcut ortak stilleri incele. İlk uygulamayı Genel Bakış ekranında yap. Kartların, grafiklerin ve tabloların mevcut konumlarını koru.
+
+Başlıklarda Barlow Condensed, gövde metinlerinde Inter kullan. Turuncuyu birincil işlemler ve seçili öğeler için değerlendir. Açılır listelerde seçili değer, klavye odağı ve pasif durum birbirinden kolayca ayırt edilsin. “Kampanya Oluştur” düğmesinin yazısını ve simgesini beyaz yap. Genel Bakış’ta oluşturduğun kuralları ortak bileşenlere taşı ve diğer ekranlara uygula. Masaüstünde ve dar ekranda aynı işlemlerin erişilebilir kaldığını doğrula.
+
+## 58 • KPI kartları, menü grupları ve rol matrisi
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 03 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Özet kartları ve izinler
+
+O / Amaç · Göstergeleri ve rolleri okunur kılmak
+
+S / Stil · Hizalı kartlar ve matris
+
+T / Ton · Net
+
+A / Hedef kitle · CRM yöneticileri
+
+R / Yanıt biçimi · Düzenlenmiş kartlar, menü ve izin tablosu
+
+### İstem metni
+
+Paneldeki dört özet kartını ayrı tut. Her kartta simgeyi solda aynı hizaya yerleştir, başlık ve sayısal değeri ortak bir düzene oturt. Simgeler aynı çizgi kalınlığında olsun ve ölçülen kavramı anlatsın. Grafikle doğrudan ilişkili bir kartta ilgili serinin rengini kullan. Hizmet Masası, Veri Kalitesi ve İşlemler bölümlerinde Müşteriler ekranındaki siyah ve turuncu renk düzenini koru.
+
+Rol matrisinde uzun başlıkların hücre dışına taşmasını önle. İzin verilen işlemleri onay, izin verilmeyenleri çarpı simgesiyle göster. Her iki simgeye de ekran okuyucular için anlamlı etiket ekle. Yetkileri değiştirmeden görünümü düzelt. Son olarak menü öğelerini günlük işlere göre nasıl gruplandırabileceğimizi ayrı bir öneri olarak sun. Menü sırasını bu aşamada değiştirme.
+
+## 59 • Oturum açma ve kayıt deneyimi
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 04 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Hesap erişimi
+
+O / Amaç · Kayıt seçeneklerini ve girişi kolaylaştırmak
+
+S / Stil · İki sütunlu düzen
+
+T / Ton · Yönlendirici
+
+A / Hedef kitle · İşletmeler ve kullanıcılar
+
+R / Yanıt biçimi · Giriş ekranı ve kayıt akışları
+
+### İstem metni
+
+Paylaştığım görseli kullanarak GELSENE CRM için iki sütunlu bir giriş ekranı hazırla. Solda görsel ve platformu tanıtan kısa bir Türkçe metin, sağda giriş formu yer alsın. GitHub ve Google seçeneklerini kaldır. Formun altında “Hesabın yok mu? Kayıt ol” bağlantısına yer ver. Dekoratif noktaları, “Bandırma pilotu” ifadesini ve kaldırılan öğelerin bıraktığı gereksiz boşlukları temizle.
+
+Kayıt akışında “İşletme Olarak Kayıt Ol” ve “Kullanıcı Olarak Kayıt Ol” seçeneklerini sun. Masaüstünde bir kategori seçildiğinde veya KVKK metni açıldığında sol görselin boyutu, kırpılması ve üzerindeki metnin konumu sabit kalsın. Uzayan içeriği sağ panelde göster. Mobil görünümde formu tek sütunda dene ve KVKK metni açıkken de devam düğmesine ulaşılabildiğini kontrol et.
+
+## 60 • Etkileşimli grafikler ve tablo okunabilirliği
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 05 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Kategori analizleri
+
+O / Amaç · Grafik etkileşimlerini tutarlı kılmak
+
+S / Stil · Okunaklı grafik ve tablo
+
+T / Ton · Açık
+
+A / Hedef kitle · CRM kullanıcıları
+
+R / Yanıt biçimi · Uzun Türkçe etiketlerle sınanmış ekranlar
+
+### İstem metni
+
+İçerik Dağılımı ve Kampanya Kategori Analizi grafiklerini aynı etkileşim mantığıyla güncelle. Kullanıcı halka grafiğin bir dilimine geldiğinde merkezde yalnızca o kategoriye ait ad ve değer görünsün. Örneğin “Etkinlik” diliminden “Kampanya” dilimine geçince önceki etiket tamamen kaybolsun. İşaretçi grafik alanından çıkınca genel özet geri gelsin. Aynı bilgiye klavye ve dokunmatik ekranla da erişilebilsin.
+
+Merkezdeki yazı boyutunu uzun Türkçe kategori adlarıyla dene. Tablolarda il ve ilçe metinlerini sola hizala ve satır içinde dikey olarak ortala. Adres ve telefon alanlarındaki varsayılan mavi, altı çizili görünümü panelin tipografisine uyarla. Bağlantı işlevlerini, görünür klavye odağını ve mevcut sütun düzenini koru.
+
+## 61 • RFM matrisinden müşteri stratejisine
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 06 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · RFM analizi
+
+O / Amaç · Segmentleri kampanya kararlarına bağlamak
+
+S / Stil · Etkileşimli matris
+
+T / Ton · Analitik
+
+A / Hedef kitle · İşletme sahipleri
+
+R / Yanıt biçimi · Müşteri sayısı kontrolü ve kampanya önerisi
+
+### İstem metni
+
+Bir CRM analisti olarak GELSENE’in RFM ekranını incele. Bir işletme sahibi bu ekrana baktığında hangi müşteri grubuna öncelik vermesi gerektiğini anlayabilsin. Önce son işlemden bu yana geçen süre, işlem sıklığı ve parasal değer ölçütlerinin hangi kayıtlardan hesaplandığını doğrula. Uygulama etkileşimi ile işletme harcamasını ayrı değerlendir.
+
+Matriste eksenlerin yönünü, segment adlarını ve müşteri sayılarını kolay okunur hâle getir. Bir segment seçildiğinde bu gruba kimlerin girdiğini, grubun neden önemli olduğunu ve hangi kampanyanın denenebileceğini göster. Örneğin geçmişte sık alışveriş yapan ancak uzun süredir gelmeyen müşteriler için bir geri kazanım önerisi üret. Seçilen grubun büyüklüğünü müşteri listesiyle karşılaştır ve varsa hesaplama farkını açıkla.
+
+## 62 • Haftalık aktivite haritası
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 07 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Saatlik kullanım
+
+O / Amaç · Ölçülmeyen saatlerle sıfır aktiviteyi ayırmak
+
+S / Stil · Filtrelenebilir ısı haritası
+
+T / Ton · Nesnel
+
+A / Hedef kitle · CRM analistleri
+
+R / Yanıt biçimi · Kayıtlarla karşılaştırılmış harita ve yoğun saat özeti
+
+### İstem metni
+
+GELSENE Analitik ekranına “Kullanıcılar haftanın hangi günlerinde ve hangi saatlerde daha aktif?” sorusunu yanıtlayan bir ısı haritası ekle. Önce hangi olayların aktivite sayıldığını, tarih filtresini ve saat dilimini mevcut veriden doğrula. Haftanın yedi gününü satırlara, günün saatlerini sütunlara yerleştir. Yoğunluğu tek bir rengin açık ve koyu tonlarıyla anlat.
+
+Özellikle 03.00–10.00 arasını incele. Saatler eksikse zaman dizisini tamamla. Kaydı olmayan saatlerle ölçüm yapılamayan saatleri ayırt et. Grafiği dolu göstermek için değer üretme. Hücreye gelindiğinde gün, saat aralığı ve aktivite sayısı görünsün. Filtre değişince haritayı yeniden hesapla. Hücrelerin toplamını aynı dönemin kaynak kayıtlarıyla karşılaştır ve en yoğun zaman aralığını kısa bir cümleyle özetle.
+
+## 63 • Kampanya taslağından yayın öncesi kontrole
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 08 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Sakin saatler için kampanya
+
+O / Amaç · Yayın öncesinde hedefleme ve maliyeti kontrol etmek
+
+S / Stil · Adım adım taslak
+
+T / Ton · Yönlendirici
+
+A / Hedef kitle · İşletme sahipleri
+
+R / Yanıt biçimi · Müşteri önizlemesi, erişim ve maliyet bilgisi
+
+### İstem metni
+
+Bir işletme sahibinin sakin saatlerde ziyaretçi sayısını artırmak istediğini düşün. GELSENE’deki mevcut kampanya taslağını bu senaryo üzerinden değerlendir. Önce hangi alanların çalıştığını ve işletme sahibinin hangi kararlar için ek bilgiye ihtiyaç duyduğunu belirle. Çalışan özellikleri koruyarak eksikleri tamamla.
+
+Kullanıcı önce kampanyanın amacını ve geçerli şubeleri belirlesin. Ardından hedef kitleyi tüm müşterilerden veya RFM segmentlerinden seçebilsin. Teklif türü, geçerli gün ve saatler, kullanım yöntemi, kota, iletişim kanalları ve bütçe birbirini izleyen adımlarda düzenlensin. Önceki adıma dönüldüğünde girilen bilgiler korunsun.
+
+Son adımda müşterinin göreceği kampanya metnini, tahmini erişimi ve hesaplanabilen maliyeti birlikte göster. Hedef kitlesi boş, tarihleri çelişkili veya kotası geçersiz bir taslağın hangi alanda düzeltilmesi gerektiğini açıkça belirt. Örnek bir kafe kampanyasını taslak olarak kaydet, yeniden aç ve seçimlerin korunduğunu doğrula. Gerçek gönderim yapma.
+
+## 64 • Yeni destek kaydını adımlara ayırma
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 09 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Hizmet masası formu
+
+O / Amaç · Talep oluştururken eksik ve çift kaydı önlemek
+
+S / Stil · Aşamalı form
+
+T / Ton · Açık
+
+A / Hedef kitle · Destek görevlileri
+
+R / Yanıt biçimi · Her adımda alan doğrulaması yapan kayıt akışı
+
+### İstem metni
+
+GELSENE Hizmet Masası’nda uzun bir formu aşağı kaydırırken talebin bağlamını kaybetmek kolaylaşıyor. Mevcut alanları incele ve kayıt oluşturmayı kısa adımlara böl. Örnek vaka olarak bir kafede QR kodunu okuttuğu hâlde indirim alamayan kullanıcıyı ele al.
+
+İlk adımda başvuru kanalını ve ilgili kişiyi belirle. Sonraki adımda sorun türünü, kategoriyi, ilgili işletmeyi ve kampanyayı seçtir. Açıklama ve ekleri aldıktan sonra etki alanına göre öncelik ve sorumlu ekip öner. Son ekranda kayıt özetini göster. Görevli önceki adıma dönüp bir alanı değiştirebilsin.
+
+Zorunlu alan eksikse ilgili adımda anlaşılır bir uyarı ver. Kaydet düğmesine art arda basıldığında tek kayıt oluştuğunu ve bağlantı hatasında yazılan açıklamanın korunduğunu test et.
+
+## 65 • Destek talebini çözüme ulaştırma
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 10 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Talep takibi
+
+O / Amaç · Bekleme ve çözüm adımlarını kaydetmek
+
+S / Stil · İşlem geçmişine dayalı
+
+T / Ton · Profesyonel
+
+A / Hedef kitle · Destek görevlileri
+
+R / Yanıt biçimi · Yanıt ve çözüm süreci izlenebilen talep
+
+### İstem metni
+
+Hizmet Masası’nda “Aç” düğmesiyle bir talebi okuyan görevlinin bundan sonra ne yapacağını açık hâle getir. QR koduyla indirimin uygulanmadığı örnek kaydı kullanarak incelemeden kapanışa kadar bütün süreci takip et. Kayıt ayrıntısında sorumlu ekip, durum, işlem geçmişi ve bir sonraki işlem kolayca bulunabilsin.
+
+Görevli, işletmeden yanıt beklediğini kaydedebilsin ve çözüm sağlandığında yapılan işlemi çözüm alanına yazabilsin. Ekip içi not ile kullanıcıya iletilecek açıklamayı ayır. Çözülen kaydı yeniden açıp geçmişin korunduğunu doğrula. Son olarak “Kaydı nereden açarım, çözümü nereye yazarım, talebi nasıl kapatırım?” sorularını ekranlardaki gerçek düğme adlarıyla yanıtlayan tek sayfalık bir PDF rehberi hazırla.
+
+## 66 • Sentetik veriler ve belge inceleme
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 11 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · Belge inceleme
+
+O / Amaç · Başvuruları kişisel veri kullanmadan denemek
+
+S / Stil · Açıkça etiketlenmiş örnekler
+
+T / Ton · Özenli
+
+A / Hedef kitle · Belge inceleme ekibi
+
+R / Yanıt biçimi · Dört sentetik başvuru için örnek belgeler
+
+### İstem metni
+
+CRM’deki örnek verilerin hangi modüllerde kullanıldığını incele. Özellikle Belge İnceleme ekranında tüm başvuruların aynı durumda görünmesinin nedenini araştır. Durum sayaçlarının sabit değerlerden mi yoksa listelenen kayıtlardan mı geldiğini kontrol et.
+
+Dört örnek öğrenci başvurusu için kişisel veri içermeyen, üzerinde açıkça “Örnek belge” yazan dört ayrı belge hazırla. “Belgeyi görüntüle” seçeneği doğru başvuruya ait belgeyi açsın. İncelenen, onaylanan ve reddedilen başvuruları mevcut sentetik veri üretim mantığına uygun biçimde örneklendir. Bir başvurunun durumunu değiştirdiğinde ilgili sayaçların, filtrelenmiş listenin ve toplam kayıt sayısının tutarlı kaldığını doğrula.
+
+## 67 • Veritabanı şeması ve veri akışı
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 12 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · CRM veri modeli
+
+O / Amaç · Kalıcı kayıtları ve üretilen analizleri ayırmak
+
+S / Stil · İşlevlere göre bölünmüş diyagram
+
+T / Ton · Teknik
+
+A / Hedef kitle · Yazılım ekibi
+
+R / Yanıt biçimi · Düzenlenebilir şema ve iki işlem örneği
+
+### İstem metni
+
+GELSENE CRM’in GitHub’daki güncel sürümünü temel alarak veritabanı şemasını çıkar. Tablo oluşturma ifadelerini, sonradan eklenen alanları ve uygulamanın okuma-yazma sorgularını birlikte incele. Her tablo için birincil anahtarı, önemli alanları ve ilişkileri göster. Veritabanında tanımlanan yabancı anahtarlarla yalnızca uygulama kodunda kurulan bağlantıları farklı çizgilerle belirt ve küçük bir açıklama ekle.
+
+Diyagramı işlevsel bölümlere ayır. Bir kampanya taslağının kaydedilmesini ve bir destek kaydının çözüme taşınmasını örnek alarak hangi tabloların değiştiğini açıkla. Kalıcı veritabanı dışında üretilen analitik verileri ayrıca işaretle. Kodda doğrulayamadığın bir ilişkiyi kesinmiş gibi çizme. Çıktıyı hem düzenlenebilir kaynak hem de okunabilir bir görsel olarak teslim et.
+
+## 68 • Demo erişimi ve teknik teslim rehberi
+
+GELSENE-CRM-promptlari.md · Kaynak sırası 13 · Konuya göre yeniden düzenlenmiş istem
+
+### CO-STAR özeti
+
+C / Bağlam · CRM teslimi
+
+O / Amaç · Kurulumu ve rol erişimlerini açıklamak
+
+S / Stil · Senaryo tabanlı rehber
+
+T / Ton · Anlaşılır
+
+A / Hedef kitle · Projeyi değerlendirenler
+
+R / Yanıt biçimi · Kurulum yönergeleri ve üç rol için testler
+
+### İstem metni
+
+Projeyi ilk kez açacak birinin GELSENE CRM’i kurup temel işlemleri kendi başına deneyebilmesi için Türkçe bir README bölümü hazırla. Yalnızca inceleme yap ve metni Markdown olarak sun. Komutları proje dosyalarından doğrula. Yerel adresi ve varsa doğrulanmış canlı bağlantıyı ayrı göster. Demo parolalarının nasıl oluşturulduğunu ve yetkili kişinin bunlara nereden ulaşacağını anlat. Gerçek parola, API anahtarı veya kişisel veri paylaşma.
+
+Yönetici, işletme sahibi ve topluluk sahibi için birer kısa test senaryosu yaz. Her senaryoda hangi menünün açılacağını, hangi işlemin yapılacağını ve ekranda ne görülmesi gerektiğini belirt. Sentetik verilerin nasıl üretildiğini açıkla. Web sitesi, mobil uygulama ve yapay zekâ bağlantılarının her biri için çalıştığını doğruladığın kısmı, örnek veriye dayanan kısmı ve henüz test edemediğin noktaları ayrı ayrı bildir.
+
+## 69 • Mobil asistan
 
 Geriye dönük örnek • Geçmiş kullanım kaydı değildir.
 
@@ -793,7 +2167,7 @@ A / Hedef kitle · Gelsene’ye giriş yapmış öğrenciler.
 
 R / Yanıt · React Native sohbet ekranı ve Supabase fonksiyonu hazırla. Gemini anahtarını sunucuda tut. Bandırma için Open-Meteo kaynağını belirt.
 
-## 20 • CRM hareket akışı
+## 70 • CRM hareket akışı
 
 Geriye dönük örnek • Geçmiş kullanım kaydı değildir.
 
@@ -809,7 +2183,7 @@ A / Hedef kitle · CRM yöneticisi.
 
 R / Yanıt · Salt okunur Supabase sorgusu ve yönetici yetkisi arayan bir Node.js uç noktası üret. Erişimi olmayan roller ve boş liste için test ekle.
 
-## 21 • Tanıtım sitesi ve iletişim formu
+## 71 • Tanıtım sitesi ve iletişim formu
 
 Geriye dönük örnek • Geçmiş kullanım kaydı değildir.
 
@@ -825,7 +2199,7 @@ A / Hedef kitle · Siteyi ziyaret eden öğrenciler ve mesajları inceleyen CRM 
 
 R / Yanıt · Node.js ile iki sunucuyu yerelde çalıştır. Test verisi onayı yoksa kaydı reddet. Başarılı iletimi, yetkisiz rolü ve geçersiz adresi otomatik testlerle doğrula.
 
-## 22 • Masaüstünde ilan arama ve asistan
+## 72 • Masaüstünde ilan arama ve asistan
 
 Geriye dönük örnek • Geçmiş kullanım kaydı değildir.
 
